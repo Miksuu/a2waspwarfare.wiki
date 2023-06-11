@@ -1,4 +1,4 @@
-Welcome to the wiki of the "Warfare" project for Arma 2: Operation Arrowhead. This project is a CTI (Capture The Island) mode that was initially revised by the development team WASP and later continued and enhanced by the Miksuu community.
+Welcome to the wiki of the Miksuu Warfare project for Arma 2: Operation Arrowhead. This project is a CTI (Capture The Island) mode that was initially revised by the development team WASP and later continued and enhanced by the Miksuu community.
 # What is CTI Warfare mode?
 
 CTI Warfare mode is a game mode for Arma 2: Operation Arrowhead in which two factions battle to gain control of an island. Players must capture strategic areas, recruit troops, manage resources, and conduct military operations to achieve superiority on the island.
