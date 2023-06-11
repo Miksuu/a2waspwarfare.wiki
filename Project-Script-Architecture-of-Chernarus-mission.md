@@ -43,37 +43,37 @@ The main folder is called "Client." Inside this folder, we find several subfolde
 8. Subfolder "**PVFunctions**":
    This subfolder contains files with the extension ".sqf" that include specific functions used by the client for specific gameplay features. For example, "Func_Client_LowGear.sqf" manages low gear shifting.
 
-9. Subfolder "Functions":
+9. Subfolder "**Functions**":
         This subfolder contains files with the ".sqf" extension, which are script files containing various functions used by the client. These functions handle specific tasks or operations within the mod, such as handling player actions, managing AI behavior, etc.
 
-10. Subfolder "GUI":
+10. Subfolder "**GUI**":
         This subfolder contains files related to graphical user interface (GUI) elements used by the client. These files define the layout, appearance, and functionality of in-game menus, HUD elements, and other graphical components.
 
-11. Subfolder "Images":
+11. Subfolder "**Images**":
         This subfolder contains image files used by the client, such as icons, textures, and other graphical assets. These images are referenced and displayed within the mod's GUI or other visual elements.
 
-12. Subfolder "Sounds":
+12. Subfolder "**Sounds**":
         This subfolder contains audio files used by the client. These files can include sound effects, ambient sounds, music, and other audio assets that enhance the immersive experience of the mod.
 
-13. Subfolder "UI":
+13. Subfolder "**UI**":
         This subfolder contains files related to user interface (UI) customization and configuration. These files define the layout, behavior, and appearance of the mod's UI elements, allowing players to customize their interface preferences.
 
-14. Subfolder "Modules":
+14. Subfolder "**Modules**":
         This subfolder contains files that define specific gameplay modules or features offered by the mod. These modules can include additional game mechanics, missions, or other enhancements that players can utilize in their gameplay.
 
-15. Subfolder "PVFunctions":
+15. Subfolder "**PVFunctions**":
         This subfolder contains files with the ".sqf" extension that contain specific functions used by the client for particular gameplay features. For example, "Func_Client_LowGear.sqf" is used to handle low gear shifting, "Func_Client_Radio.sqf" is used for radio functionality, etc.
 
-16. Subfolder "Sound":
+16. Subfolder "**Sound**":
         This subfolder contains files with the ".ogg" extension, which are audio files used by the client in the game. For example, "Explosion1.ogg" is used for explosion sound, "RadioStatic.ogg" is used for radio static noise, etc.
 
-17. File "Client_Dialog.hpp":
+17. File "**Client_Dialog.hpp**":
         This file is a definition file for the client's dialogues used in the game. It contains information about the layout, style, and content of dialogue boxes.
 
-18. File "Client.hpp":
+18. File "**Client.hpp**":
         This is a main file that defines constants, variables, and main functions used by the client in the game.
 
-19. File "Client_Init.sqf":
+19. File "**Client_Init.sqf**":
         This file is executed during the initialization of the client in the game. It can contain instructions to load different files, initialize variables, etc.
 
 Overall, the "Client" folder organizes the necessary components for the client's functionality, ranging from actions and user interface management to initialization and specialized modules.
