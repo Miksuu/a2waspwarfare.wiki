@@ -15,9 +15,8 @@ We actively encourage the community to contribute to the Warfare project. Whethe
 
 # Additional Resources
 
-    Main project page on GitHub]([https://github.com/Miksuu/a2waspwarfare](https://github.com/Miksuu/a2waspwarfare))
-    Miksuu Community Forum on Discord]([https://discord.gg/wRSCMSd3am](https://discord.gg/wRSCMSd3am))
-
+    Main project page on GitHub : [https://github.com/Miksuu/a2waspwarfare](https://github.com/Miksuu/a2waspwarfare)
+    Miksuu Community Forum on Discord : [https://discord.gg/wRSCMSd3am](https://discord.gg/wRSCMSd3am)
 Feel free to explore the wiki content for detailed information on the CTI Warfare mode and community contributions.
 
 We are excited about your interest in the Warfare project, and we hope you enjoy the gaming experience it offers. If you have any questions or suggestions, don't hesitate to contact us!
