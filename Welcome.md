@@ -2,7 +2,7 @@ Welcome to the wiki of the Miksuu Warfare project for Arma 2: Operation Arrowhea
 # What is CTI Warfare mode?
 
 CTI Warfare mode is a game mode for Arma 2: Operation Arrowhead in which two factions battle to gain control of an island. Players must capture strategic areas, recruit troops, manage resources, and conduct military operations to achieve superiority on the island.
-# Objectives of the Warfare project
+# Objectives of the Miksuu Warfare project
 
 The Miksuu Warfare project aims to improve and expand the CTI Warfare mode to provide players with a more immersive and dynamic gaming experience. We strive to introduce new features, optimize performance, fix bugs, and balance gameplay.
 # Contributions and Participation
