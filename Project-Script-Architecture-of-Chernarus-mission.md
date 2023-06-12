@@ -110,8 +110,28 @@ In summary, the "functions" folder in the context of an ArmA 2: Operation Arrowh
 
    The "Init" folder contains SQF files that handle the initialization and configuration of various aspects of the mission. These files may include initializing airports, defining boundaries for the game area, common configuration, defining constant variables, and more. Generally, the "Init" folder is used to prepare and set up the foundational elements of the mission before its execution.
 
+4. Folder: "**Module**"
+
+   The "Module" folder contains several sub-folders and files that serve specific purposes in the mission:
+
+    * The "**Arty**" sub-folder appears to be dedicated to artillery functionalities, with files such as "ARTY_HandleILLUM.sqf" and "ARTY_HandleSADARM.sqf" handling illuminations and SADARM projectiles, respectively. The files "ARTY_mobileMissionFinish.sqf" and "ARTY_mobileMissionPrep.sqf" seem to be related to mobile artillery missions.
+
+    * The "**CIPHER**" sub-folder includes files like "CIPHER_Init.sqf" and "CIPHER_Sort.sqf" that handle encryption initialization and sorting.
+
+    * The "**IRS**" sub-folder contains files like "IRS_CreateSmoke.sqf" and "IRS_DeploySmoke.sqf" for smoke creation and deployment. The files "IRS_HandleMissile.sqf," "IRS_Init.sqf," and "IRS_OnIncomingMissile.sqf" are involved in managing incoming missiles and initializing the IRS system.
+
+    * The "**Reaktiv**" sub-folder consists of files "Reaktiv_Init.sqf" and "Reaktiv_OnHandleDamage.sqf" for initializing and managing reactions to damage.
 
 ## Headless
+The "Headless" folder consists of two sub-folders:
+
+1. "**Functions**" sub-folder:
+   - "HC_IsHeadlessClient.sqf" file: This file contains functions or logic related to determining whether a client is a headless client. It likely provides functionality specific to headless client operations.
+
+2. "**Init**" sub-folder:
+   - "Init_HC.sqf" file: This file is responsible for the initialization of the headless client. It likely contains code or configurations required to set up the headless client.
+
+In summary, the "Headless" folder plays an important role in managing the headless client functionality. It includes the necessary functions in the "Functions" sub-folder, such as "HC_IsHeadlessClient.sqf," and the initialization process in the "Init" sub-folder, specifically the "Init_HC.sqf" file.
 ## Rsc
 ## Server
 ## Sounds
