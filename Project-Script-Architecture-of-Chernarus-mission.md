@@ -139,31 +139,31 @@ The "Rsc" folder is crucial for handling the user interface and resources in the
 The "Server" folder plays a critical role in managing server-related functionalities in the project. It includes sub-folders and files responsible for handling AI behavior, configurations, construction, cleanup, functions, initialization, modules, player-voted functions, and support operations.
 It consists of several sub-folders and files that contribute to the overall server operations. Here's an overview of each sub-folder and its purpose:
 
-    1. "**AI**" sub-folder:
+1. "**AI**" sub-folder:
         It contains files related to AI behavior and orders. For example, "AI_MoveTo.sqf," "AI_Patrol.sqf," "AI_TownPatrol.sqf," "AI_WPAdd.sqf," and "AI_WPRemove.sqf" handle AI movement, patrols, and waypoint manipulation.
 
-    2. "**Config**" sub-folder:
+2. "**Config**" sub-folder:
         The "Config_GUE.sqf" file likely includes specific configurations for the GUE (Guerrilla) side in the project. It may contain settings or variables relevant to the GUE faction.
 
-    3. "**Construction**" sub-folder:
+3. "**Construction**" sub-folder:
         This sub-folder manages construction-related operations. Files like "Construction_HQSite.sqf," "Construction_MediumSite.sqf," "Construction_SmallSite.sqf," and "Construction_StationaryDefense.sqf" handle the creation of different types of construction sites and stationary defenses.
 
-    4. "**FSM**" sub-folder:
+4. "**FSM**" sub-folder:
         The "FSM" sub-folder includes files that handle various server cleanup and restoration tasks. For example, "crater_cleaner.sqf," "droppeditems_cleaner.sqf," "mines_cleaner.sqf," and "ruins_cleaner.sqf" manage the cleanup of specific elements from the game world.
 
-    5. "**Functions**" sub-folder:
+5. "**Functions**" sub-folder:
         This sub-folder contains numerous functions used by the server. Files like "Server_AI_Com_Upgrade.sqf," "Server_AssignNewCommander.sqf," "Server_HandleBuildingDamage.sqf," "Server_HandleEmptyVehicle.sqf," and many others handle different aspects of server logic and operations.
 
-    6. "**Init**" sub-folder:
+6. "**Init**" sub-folder:
         The "Init" sub-folder includes initialization files for various server components. "Init_Defenses.sqf," "Init_Server.sqf," and "Init_Towns.sqf" likely handle the initialization of defenses, server settings, and town-related functionalities, respectively.
 
-    7. "**Module**" sub-folder:
+7. "**Module**" sub-folder:
         This sub-folder likely contains additional modules or plugins for server functionality. For example, the "NEURO" sub-folder may contain a specific module called "NEURO.sqf" for advanced server features.
 
-    8. "**PVFunctions**" sub-folder:
+8. "**PVFunctions**" sub-folder:
         The "PVFunctions" sub-folder includes files responsible for handling various player-voted functions. These files, such as "RequestAutoWallConstructinChange.sqf," "RequestCommanderVote.sqf," "RequestDefense.sqf," "RequestJoin.sqf," and others, handle different player-requested actions and functionalities.
 
-    9. "**Support**" sub-folder:
+9. "**Support**" sub-folder:
         This sub-folder manages support-related operations. Files like "Support_ParaAmmo.sqf," "Support_Paratroopers.sqf," "Support_ParaVehicles.sqf," and "Support_UAV.sqf" handle support actions such as supplying ammunition, deploying paratroopers, and controlling UAVs.
 
 ## Sounds
