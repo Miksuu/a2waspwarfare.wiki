@@ -167,5 +167,22 @@ It consists of several sub-folders and files that contribute to the overall serv
         This sub-folder manages support-related operations. Files like "Support_ParaAmmo.sqf," "Support_Paratroopers.sqf," "Support_ParaVehicles.sqf," and "Support_UAV.sqf" handle support actions such as supplying ammunition, deploying paratroopers, and controlling UAVs.
 
 ## Sounds
+The "Sounds" folder contains audio files that contribute to the immersive experience of the game. These files include a sound effect for bipod activation, a configuration file for sound-related settings, and an audio cue indicating an incoming threat.
+
 ## Textures
+The "Textures" folder in the project contains various texture files used for visual elements in the game. These files include camouflage patterns, base textures for objects or terrain, solid colors, vehicle components, logos, and more. They are essential for enhancing the visual appeal and realism of the game by providing detailed textures for different in-game assets. The textures contribute to the overall immersive experience and help create a visually engaging environment for players.
+
 ## Wasp
+The "WASP" folder in the project contains several files and subfolders that serve different purposes.
+
+1. In the "**actions**" subfolder, there are scripts such as "Action_RepairMHQDepot.sqf," "AddActions.sqf," "car_wheel_new.sqf," "GearYouUnit.sqf," and "OnKilled.sqf." These scripts are responsible for implementing various actions within the game, including repairing the MHQ Depot, adding actions to objects, handling car wheel functionality, managing gear for the player's unit, and handling events when an entity is killed.
+
+2. The "**baserep**" subfolder contains files like "data.sqf," "init.sqf," "repair.sqf," and "viem.sqf." These scripts are related to base repair functionality and deal with initializing data, initiating repairs, and viewing repair progress.
+
+3. The "**common**" subfolder consists of the "procInitComm.sqf" script, which is likely responsible for initializing common procedures or functions used throughout the game.
+
+The "**rpg_dropping**" subfolder includes the "DropRPG.sqf" script, which likely handles the dropping of rocket-propelled grenades (RPGs) in the game.
+
+The "**unsort**" subfolder contains the "StartVeh.sqf" script, which may be responsible for starting or initializing vehicles in the game.
+
+Overall, the "WASP" folder contains a collection of scripts and subfolders that contribute to various aspects of gameplay, including actions, repairs, common procedures, RPG dropping, vehicle initialization, and client initialization.
