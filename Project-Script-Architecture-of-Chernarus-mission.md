@@ -73,42 +73,42 @@ Overall, the "common" folder organizes configuration files and functions related
 
 1. Folder: "**Config**"
         This folder contains configuration files related to various aspects of the system. It includes subfolders for different configurations.
-* Subfolder: "**Core**"
+   * Subfolder: "**Core**"
             This subfolder contains core configuration files for different factions (e.g., CDF, GUE, INS, RU, USMC, etc.). Each faction has its own configuration file.
-* Subfolder: "**Core_Artillery**"
+   * Subfolder: "**Core_Artillery**"
             This subfolder contains artillery configuration files for different factions, specifying their artillery capabilities.
-* Subfolder: "**Core_Models**"
+   * Subfolder: "**Core_Models**"
             This subfolder contains model configuration files for different game models, such as "Arrowhead," "CombinedOps," etc.
-* Subfolder: "**Core_Root**"
+   * Subfolder: "**Core_Root**"
             This subfolder contains root configuration files for different factions, defining their root settings.
-* Subfolder: "**Core_Squads**"
+   * Subfolder: "**Core_Squads**"
             This subfolder contains squad configuration files for different factions, defining their squad settings.
-* Subfolder: "**Core_Structures**"
+   * Subfolder: "**Core_Structures**"
             This subfolder contains structure configuration files for different factions, specifying their structure settings.
-* Subfolder: "**Core_Units**"
+   * Subfolder: "**Core_Units**"
             This subfolder contains unit configuration files for different factions, defining their unit settings.
-* Subfolder: "**Core_Upgrades**"
+   * Subfolder: "**Core_Upgrades**"
             This subfolder contains upgrade configuration files for different factions, specifying their upgrade options.
-* Subfolder: "**Defenses**"
+   * Subfolder: "**Defenses**"
             This subfolder contains defense configuration files for different factions, defining their defense settings.
-* Subfolder: "**Gear**"
+   * Subfolder: "**Gear**"
             This subfolder contains gear configuration files for different factions, specifying their gear options.
-* Subfolder: "**Groups**"
+   * Subfolder: "**Groups**"
             This subfolder contains group configuration files for different factions, defining their group settings.
-* Subfolder: "**Loadout**"
+   * Subfolder: "**Loadout**"
             This subfolder contains loadout configuration files for different factions, specifying their loadout options.
-* Other configuration files: "Config_Backpack.sqf," "Config_Defenses_Towns.sqf," "Config_Groups.sqf," "Config_Magazines.sqf," "Config_SetTemplates.sqf," "Config_SortMagazines.sqf," "Config_SortWeapons.sqf," and "Config_Weapons.sqf."
+   * Other configuration files: "Config_Backpack.sqf," "Config_Defenses_Towns.sqf," "Config_Groups.sqf," "Config_Magazines.sqf," "Config_SetTemplates.sqf," "Config_SortMagazines.sqf," "Config_SortWeapons.sqf," and "Config_Weapons.sqf."
         Additionally, there is a "readme.txt" file providing information or instructions related to the configuration files.
 
 2. Folder: "**Functions**"
         
-This folder contains various functions that can be used by the system. Each function is defined in a separate file. The SQF files included in the "functions" folder are organized to group together different reusable functions that are common to the mission. These functions may cover various aspects such as vehicle manipulation, unit creation and placement, objective management, client-server communication, event handling, and more.
+   This folder contains various functions that can be used by the system. Each function is defined in a separate file. The SQF files included in the "functions" folder are organized to group together different reusable functions that are common to the mission. These functions may cover various aspects such as vehicle manipulation, unit creation and placement, objective management, client-server communication, event handling, and more.
 By using these function files, mission creators can save time and effort by reusing predefined functionalities instead of having to recreate them from scratch. This enhances the efficiency of mission development and ensures consistency in the implementation of different functionalities.
 In summary, the "functions" folder in the context of an ArmA 2: Operation Arrowhead mission creation project contains SQF files that group reusable functions, aiming to facilitate mission development and provide common and practical features for an enhanced gameplay experience.
 
 3. Folder: "**Init**"
 
-The "Init" folder contains SQF files that handle the initialization and configuration of various aspects of the mission. These files may include initializing airports, defining boundaries for the game area, common configuration, defining constant variables, and more. Generally, the "Init" folder is used to prepare and set up the foundational elements of the mission before its execution.
+   The "Init" folder contains SQF files that handle the initialization and configuration of various aspects of the mission. These files may include initializing airports, defining boundaries for the game area, common configuration, defining constant variables, and more. Generally, the "Init" folder is used to prepare and set up the foundational elements of the mission before its execution.
 
 
 ## Headless
