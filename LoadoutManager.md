@@ -8,7 +8,7 @@ Author: Miksuu
 Additionally the program brings these changes (and any other code change excluding [mission.sqm](https://github.com/Miksuu/a2waspwarfare/blob/master/Missions/%5B55-2hc%5Dwarfarev2_073v48co.chernarus/mission.sqm), and [version.sqf](https://github.com/Miksuu/a2waspwarfare/blob/master/Missions/%5B55-2hc%5Dwarfarev2_073v48co.chernarus/version.sqf) files) to our modded maps which we currently run biweekly events on the weekends.
 
 # Why we created this tool
-Before we started working Air Balance Patch (add the patch notes here...)
+Before we started working [The Air Balance Patch](https://github.com/Miksuu/a2waspwarfare/wiki/Changelog#v12082023-miksuu-jupiter-cleinstein-dmr)
 
 # SqfFileGenerator.cs
 [SqfFileGenerator.cs](https://github.com/Miksuu/a2waspwarfare/blob/master/Tools/LoadoutManager/SqfFileGenerators/SqfFileGenerator.cs) is a C# utility class central to the [LoadoutManager](https://github.com/Miksuu/a2waspwarfare/tree/master/Tools/LoadoutManager) program. It specializes in generating SQF (Status Quo Script) files that are tailored to specific loadout configurations. The class serves as a vital link between the program's data models and the SQF files used in the game.
