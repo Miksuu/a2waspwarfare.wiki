@@ -15,7 +15,7 @@ One of the key methods inside the class is GenerateAircraftSpecificLoadouts(), t
 The class processes this data to generate the SQF files' content, providing a seamless transition from the program's internal logic to the external SQF files. By doing so, the class ensures that the generated files are compliant with the specific loadout requirements that are setup properly to create a balanced game environment.
 Beyond generating content, [SqfFileGenerator.cs](https://github.com/Miksuu/a2waspwarfare/blob/master/Tools/LoadoutManager/SqfFileGenerators/SqfFileGenerator.cs) has methods for writing these configurations to files. This makes it easier to integrate them into different modded terrains. The class contains properties that store the text content for these SQF files, which can then be written to disk.
 
-# File Generation Process
+## File Generation Process
 1. Data Retrieval: The class first collects all the necessary data, such as vehicle attributes and weapon configurations, from its internal data structures.
 2. Data Processing: It then processes this data to determine the valid loadouts and other game mechanics, taking into account the factory levels and other conditions.
 3. SQF Content Creation: The processed data is then used to generate the content for Common_BalanceInit.sqf and EASA_Init.sqf
