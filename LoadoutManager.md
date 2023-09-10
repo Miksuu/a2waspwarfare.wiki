@@ -2,8 +2,8 @@ Author: Miksuu
 
 # Introduction
 [LoadoutManager](https://github.com/Miksuu/a2waspwarfare/tree/master/Tools/LoadoutManager) is a C# program (created by Miksuu) designed for managing various vehicle loadouts. It manages generating code for Arma 2’s SQF language for the essential files:
-[EASA_Init.sqf](https://github.com/Miksuu/a2waspwarfare/blob/master/Missions/%5B55-2hc%5Dwarfarev2_073v48co.chernarus/Client/Module/EASA/EASA_Init.sqf)
-& [Common_BalanceInit.sqf](https://github.com/Miksuu/a2waspwarfare/blob/master/Missions/%5B55-2hc%5Dwarfarev2_073v48co.chernarus/Common/Functions/Common_BalanceInit.sqf)
+[Common_BalanceInit.sqf](https://github.com/Miksuu/a2waspwarfare/blob/master/Missions/%5B55-2hc%5Dwarfarev2_073v48co.chernarus/Common/Functions/Common_BalanceInit.sqf) & [EASA_Init.sqf](https://github.com/Miksuu/a2waspwarfare/blob/master/Missions/%5B55-2hc%5Dwarfarev2_073v48co.chernarus/Client/Module/EASA/EASA_Init.sqf)
+
 
 Additionally the program brings these changes (and any other code change excluding [mission.sqm](https://github.com/Miksuu/a2waspwarfare/blob/master/Missions/%5B55-2hc%5Dwarfarev2_073v48co.chernarus/mission.sqm), and [version.sqf](https://github.com/Miksuu/a2waspwarfare/blob/master/Missions/%5B55-2hc%5Dwarfarev2_073v48co.chernarus/version.sqf) files) to our modded terrains which we currently run during biweekly events that are held on weekends.
 
@@ -16,7 +16,21 @@ One of the key methods inside the class is GenerateAircraftSpecificLoadouts(), t
 The class processes this data to generate the SQF files' content, providing a seamless transition from the program's internal logic to the external SQF files. By doing so, the class ensures that the generated files are compliant with the specific loadout requirements that are setup properly to create a balanced game environment.
 Beyond generating content, [SqfFileGenerator.cs](https://github.com/Miksuu/a2waspwarfare/blob/master/Tools/LoadoutManager/SqfFileGenerators/SqfFileGenerator.cs) has methods for writing these configurations to files. This makes it easier to integrate them into different modded terrains. The class contains properties that store the text content for these SQF files, which can then be written to disk.
 
+# File Generation Process
+1. Data Retrieval: The class first collects all the necessary data, such as vehicle attributes and weapon configurations, from its internal data structures.
+2. Data Processing: It then processes this data to determine the valid loadouts and other game mechanics, taking into account the factory levels and other conditions.
+3. SQF Content Creation: The processed data is then used to generate the content for Common_BalanceInit.sqf and EASA_Init.sqf
+4. File Writing: Finally, the generated SQF content is written to disk, updating the files with the new configurations.
+
 # BaseVehicle.cs
+The BaseVehicle.cs class is an abstract base class that encapsulates core functionalities and attributes applicable to all vehicle types in the game. It standardizes common properties like vehicle type, in-game display name, factory level, and production factory type through the implementation of the InterfaceVehicle interface. In addition, this class manages various weapon configurations and loadouts, including conditional weapon removal based on factory level.
+
+The BaseVehicle.cs class plays a vital role in generating the Common_BalanceInit.sqf file. It holds data structures that represent the various types of vehicles and their attributes. These data structures are then processed to create the content for the SQF file, which influences the game's balance and overall mechanics.
+
+The class includes data structures for managing various attributes and functionalities of vehicles, such as:
+- Weapon Configurations: It holds information on the various weapon types that can be equipped on each vehicle.
+- Loadouts: Manages the specific combinations of weapons and equipment that can be assigned to vehicles.
+- Factory Conditions: Includes logic for conditional weapon removal based on factory levels, affecting what can be produced in the game.
 
 # BaseAircraft.cs
 In the LoadoutManager program, loadouts for aircraft are primarily generated using the BaseAircraft.cs class. This class is an abstract foundation for all types of aircraft and is derived from the BaseVehicle.cs class. It also implements the InterfaceAircraft, encapsulating common behaviors, properties, and methods that are shared across different types of aircraft.
