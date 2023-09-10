@@ -1,4 +1,7 @@
-Here you can find the changelogs for the released patches (from our [Discord](https://discord.gg/7QcCKVmrcV)):
+Here you can find the changelogs for the released patches (from our [Discord](https://discord.gg/7QcCKVmrcV))
+
+Todo:
+Check the formatting some of the sentences. Especially when mentioning the player who reported the bug/suggested a feature.
 
 # v09092023 (Marty)
 
