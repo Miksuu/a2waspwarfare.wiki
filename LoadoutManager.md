@@ -44,9 +44,7 @@ public class SU39 : BaseAircraft
 *(Note: BaseVehicle components have been omitted for brevity as they have already been discussed.)*
 
 For EASA loadouts configuration, data in the allowedAmmunitionTypesWithTheirLimitationAmount Dictionary.
-The program automatically calculates all possible loadout combinations for a given aircraft based on this data. Note that 12 Vikhrs and 8 Hellfires will always take four pylons, and some weapons can fit many in to one pylon (for example 3 FAB250/MK82 bombs, and 20 S8 rockets per pylon!)
-
-The price of the loadout is calculated cost per pylon basis, and each of the magazines have their own price. Each new weapon currently adds +1000$ to the cost (this may be changed later per weapon). List of these costs can be found at the [Implementations folder of the Data of the Ammunition folder structure](https://github.com/Miksuu/a2waspwarfare/blob/master/Tools/LoadoutManager/Data/Ammunition/Implementations/).
+The program automatically calculates all possible loadout combinations for a given aircraft based on this data. Note that 12 Vikhrs and 8 Hellfires will always take four pylons. Additionally, some weapons can fit multiple units into a single pylon. For example, one pylon can hold 3 FAB250/MK82 bombs or 20 S8 rockets. The price of each loadout is calculated on a cost-per-pylon basis, and each magazine type has its own price. Each new weapon currently adds +1000$ to the cost (this may be changed later per weapon). List of these costs can be found at the [Implementations folder of the Data of the Ammunition folder structure](https://github.com/Miksuu/a2waspwarfare/blob/master/Tools/LoadoutManager/Data/Ammunition/Implementations/).
 
 Here's an example how one of the loadouts,
 ``[14400,'FAB-250 (6) | S-8 (40) | Kh-29 (4) | R-73 (2)',[['AirBombLauncher','S8Launcher','Ch29Launcher_Su34','R73Launcher_2'],['4Rnd_FAB_250','2Rnd_FAB_250','40Rnd_S8T','4Rnd_Ch29','2Rnd_R73']]],``
