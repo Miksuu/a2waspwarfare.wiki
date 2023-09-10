@@ -122,9 +122,13 @@ This is something we can't utilise the new system for managing the files (since 
 Thanks for the suggestion @tr1ppl3 !
 
 **-- Replaced all instances of ``side player`` with ``side group player`` syntax, fixing a rare bug when BMP-2 would spawn on top of you and killing the player, and the script would not remove the Konkurs launcher from that HF1 BMP-2 because ``side player`` returned civilian faction when the player was dead**
+
 **-- Fixed one extra repair cycle animation on the camp that the player would do for no reason, however for some reason the message is still delayed (fixing this in the future) **
+
 **-- Lowered Stryker (TOW) from LF4 to LF3**
+
 **-- Buffed Tunguska missile manoeuvrability, let me know if you still are able to dodge those ones!**
+
 **-- Fixed zero divisor errors in the missile script that boosts AA missile's speed, manoeuvrability etc.**
 
 **-- Added keys for the modified JSRS1.5 mod to fix the error with the mod (beta test of the mod, will not be in the official modpack yet, if you try it, let me know how it works for you!)**
@@ -161,6 +165,7 @@ The #rules were updated to add rule 13:
 Please report any players who seem unlockable frequently, preferably with multiple video clips, thanks.
 
 **v12082023 [The Air Balance Patch] changelog:**
+
 **-- Many vehicle additions and such as:**
 - AH-64D (TOW) at AF3 (new vehicle)
 - Mi-24V (CZ) at AF3 (new :blufor_icon: BLUFOR vehicle!)
@@ -174,13 +179,16 @@ Please report any players who seem unlockable frequently, preferably with multip
 (refer to the spreadsheet for full list of changes)
 
 **-- Removed GBU-12's from L-159 Alca**
+
 **-- Added GBU-12s to Su-25T, Su-39, and Su-34 in OPFOR loadouts**
 
 **-- Reorganised the Aircraft factory unit order to: helicopters, then jets (both categories ordered from AF0 to AF5)**
+
 **-- Build times of aircraft have been changed to: [from AF0: 25, 30, 35, 40, 45, 50 to AF5]**
 > We will probably apply these changes to other factories too later.
 
 **-- Added BRDM (Igla) to OPFOR LF4**
+
 **-- Changed BRDM (ATGM) to LF3, as it should be**
 Thanks for these @cleinstein !
 
@@ -277,6 +285,7 @@ Thanks for the bug report @opftafel007 !
 
 **-- Gave engineers ability to repair camps**
 > Now every single class excluding SpecOps can repair camps, however I think I'll remove this feature from Snipers once they receive ability to mark factories with the spotting ability.
+
 Thanks for the suggestion @malialek !
 
 **-- Removed Satchel Charge and added grenades to the engineers starting loadouts**
@@ -383,10 +392,12 @@ Thanks @cleinstein and 0=1 for the bug report.
 
 **-- Added more advanced score counting system for killing factories**
 > The formula for the reward is same than in the old mission: [bounty price] / 100 * 3. So for example HQ kill you will receive 900 points *(30000 / 100 \* 3),* and for barracks kill you will receive 90 points *(3000 / 100 \* 3)*. The difference being to the old mission version that you won't gain score for teamkilling a friendly MHQ.
+
 > Neither more expensive units don't grant higher score (yet, want this feature? https://discord.com/channels/440257265941872660/1116365031228063755/1130679339504119898 )
 
 **-- Since factory kills give score now, bounty modifier has been lowered from 7 to 4**
 > Formula for total amount of received $ for each player kill: *100 + 4 \* [score of the killed player]*.
+
 > Is this bounty amount too low in your opinion? Post about it in #suggestions .
 
 **-- Replaced LAV-25 with Pandur as a starting vehicle of BLUFOR**
@@ -473,15 +484,22 @@ Thank you @Rayswaycx#3767 for the **HUGE 250€** donation yesterday. This is th
 
 **-- Max Base AI limit has been raised from 10 to 12**
 > We might make this limit higher in the future, based on the feedback. I've created a new vote https://discord.com/channels/440257265941872660/1116365031228063755/1126570971986395196 to raise it from 12 to 14 already, since with the current player numbers and the powerful server we have it should be a good change.
+
 **-- Added current/maximum AI amount to the UI. See [Image 1]**
 > The current implementation of it only shows the current AI's (not the ones being produced in factories). In the future I might add additional data to the UI of the units that have been queued, or create a different solution for this, we'll see.
+
 **-- Added commander selection sound**
+
 **-- Replaced all references of "AI Commander" with "No Commander" (since the AI commander has been deactivated)**
+
 **-- Fixed OPFOR SpecOps class not having the correct ammunition on it's RPK weapon**
+
 **-- Fixed MG Bipod issues related conflict with the Tablock script (Press TAB to deploy it while proning down with a machine gun!)**
 > I think that there should be a feature when the player prones down with MG, that the bipod will be deployed automatically. -> https://discord.com/channels/440257265941872660/1116365031228063755/1126567798005575750
+
 **-- Removed Wildcat from the mission due to it's rocket launcher causing game to crash**
 > The vehicle will be reintroduced after it's loadouts have been reworked. I'll create a vote on https://discord.com/channels/440257265941872660/1116365031228063755/1126569670233829439 with a thread where you can suggest them. I was thinking something that with Ka-60 in the mission, we could maybe make AF2 a bit more relevant and perhaps adjust AF upgrade prices with it.
+
 *[Multiple commits by @miksuu between 03/07/2023 - 06/07/2023]*
 
 *other minor syntax fixes*
@@ -586,7 +604,9 @@ I've organised the task list a bit better now ([Image 2] & link on #trello-taskl
 # v09062023 (Miksuu)
 
 **-- AF building signs (where the aircraft will spawn) are now fixed for every faction**
+
 **-- Default and maximum view distance is now 6 000 meters**
+
 *[Multiple commits by @miksuu on 08/06/2023]*
 
 Bipod still seems to have some issues, I'll look in to it.
