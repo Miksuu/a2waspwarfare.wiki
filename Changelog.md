@@ -434,7 +434,7 @@ Check the new #vote-suggestions and please discuss the newly added suggestions i
 - The bot's status will now change also (Green/online = Chernarus, Yellow/away = Takistan)
 *[Multiple commits by @miksuu on 12/07/2023]*
 
-# v11072023
+# v11072023 (Miksuu)
 
 First of all I'd like to inform @everyone that, the rule 4 was changed to:
 > 4. Stacking (pro players joining already better team) is not allowed. Veterans are expected to watch the <#1128390247965802599> channel before joining the game to help them determine which team to join based on the current score (and current veteran counts per teams, make your own judgement with this available data). Abusers of the system will be visible on the logs and will be banned.
