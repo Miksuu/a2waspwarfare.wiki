@@ -31,6 +31,41 @@ The class includes data structures for managing various attributes and functiona
 - Loadouts: Manages the specific combinations of weapons and equipment that can be assigned to vehicles.
 - Factory Conditions: Includes logic for conditional weapon removal based on factory levels, affecting what can be produced in the game.
 
+## Example of a class that derives from BaseVehicle.cs (PANDUR.cs)
+
+The PANDUR.cs class is a concrete implementation that extends from the BaseGroundVehicle class. It specializes in defining the attributes and configurations specific to the Pandur vehicle in the game.
+
+```cs
+public class PANDUR : BaseGroundVehicle
+{
+    public PANDUR()
+    {
+        VehicleType = VehicleType.PANDUR;
+        inGameDisplayName = "Pandur";
+
+        base.vanillaGameDefaultLoadoutOnTurret.AmmunitionTypesWithCount = new Dictionary<AmmunitionType, int>
+            {
+                { AmmunitionType.ATK44HE, 2},
+                { AmmunitionType.ATK44AP, 2},
+            };
+        base.defaultLoadoutOnTurret.AmmunitionTypesWithCount = new Dictionary<AmmunitionType, int>
+            {
+                { AmmunitionType.TWOHUNDREDTENROUND25MMM242APDS, 2},
+                { AmmunitionType.TWOHUNDREDTENROUND25MMM242HEI, 2},
+            };
+
+        turretPos = 0;
+        inGameFactoryLevel = 3;
+        producedFromFactoryType = FactoryType.LIGHTFACTORY;
+
+        weaponsOnTheTurretToRemoveUntilFactoryLevelOnAVehicle = new Dictionary<WeaponType, int>
+        {
+            {WeaponType.SPIKELAUNCHER, 4},
+        };
+    }
+}
+```
+
 # BaseAircraft.cs
 In the LoadoutManager program, loadouts for aircraft are primarily generated using the BaseAircraft.cs class. This class is an abstract foundation for all types of aircraft and is derived from the BaseVehicle.cs class. It also implements the InterfaceAircraft, encapsulating common behaviors, properties, and methods that are shared across different types of aircraft.
 The class also contains functionalities for calculating weapon counts and managing ammunition types among other features. It accepts various parameters, such as the type of aircraft and ammunition, to generate tailored loadouts. The method processes these inputs to produce a loadout that can then be written into an SQF file by the SqfFileGenerator.cs class.
