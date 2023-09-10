@@ -1,3 +1,5 @@
+Author: Miksuu
+
 # Introduction
 [LoadoutManager](https://github.com/Miksuu/a2waspwarfare/tree/master/Tools/LoadoutManager) is a C# program (created by Miksuu) designed for managing various vehicle loadouts. It manages generating code for Arma 2’s SQF language for the essential files:
 [EASA_Init.sqf](https://github.com/Miksuu/a2waspwarfare/blob/master/Missions/%5B55-2hc%5Dwarfarev2_073v48co.chernarus/Client/Module/EASA/EASA_Init.sqf)
