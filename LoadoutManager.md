@@ -89,7 +89,7 @@ public class SU39 : BaseAircraft
     }
 }
 ```
-*(Note: BaseVehicle components have been omitted for brevity as they have already been discussed.)*
+*(Note: BaseVehicle components have been omitted for brevity as they have already been provided in the chapter above)*
 
 For EASA loadouts configuration, data in the allowedAmmunitionTypesWithTheirLimitationAmount Dictionary.
 The program automatically calculates all possible loadout combinations for a given aircraft based on this data. Note that 12 Vikhrs and 8 Hellfires will always take four pylons. Additionally, some weapons can fit multiple units into a single pylon. For example, one pylon can hold 3 FAB250/MK82 bombs or 20 S8 rockets. The price of each loadout is calculated on a cost-per-pylon basis, and each magazine type has its own price. Each new weapon currently adds +1000$ to the cost (this may be changed later per weapon). List of these costs can be found at the [Implementations folder of the Data of the Ammunition folder structure](https://github.com/Miksuu/a2waspwarfare/blob/master/Tools/LoadoutManager/Data/Ammunition/Implementations/).
