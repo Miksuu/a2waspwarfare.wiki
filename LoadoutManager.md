@@ -24,7 +24,7 @@ Beyond generating content, [SqfFileGenerator.cs](https://github.com/Miksuu/a2was
 # BaseVehicle.cs
 The BaseVehicle.cs class is an abstract base class that encapsulates core functionalities and attributes applicable to all vehicle types in the game. It standardizes common properties like vehicle type, in-game display name, factory level, and production factory type through the implementation of the InterfaceVehicle interface. In addition, this class manages various weapon configurations and loadouts, including conditional weapon removal based on factory level.
 
-The BaseVehicle.cs class plays a vital role in generating the Common_BalanceInit.sqf file. It holds data structures that represent the various types of vehicles and their attributes. These data structures are then processed to create the content for the SQF file, which influences the game's balance and overall mechanics.
+The BaseVehicle.cs class plays a vital role in generating the Common_BalanceInit.sqf file. It holds data structures that represent the various types of vehicles and their attributes. These data structures are then processed to create the content for the SQF file, which influences the balance of the game and overall mechanics.
 
 The class includes data structures for managing various attributes and functionalities of vehicles, such as:
 - Weapon Configurations: It holds information on the various weapon types that can be equipped on each vehicle.
