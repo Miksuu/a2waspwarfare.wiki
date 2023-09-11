@@ -65,6 +65,32 @@ public class PANDUR : BaseGroundVehicle
     }
 }
 ```
+Here are some of the key properties set within the PANDUR.cs class:
+
+VehicleType: This is set to VehicleType.PANDUR, specifying the type of the vehicle.
+
+inGameDisplayName: The in-game display name for this vehicle is set to "Pandur". Right now, this is only used for displaying the comment that is generated for the SQF code.
+
+vanillaGameDefaultLoadoutOnTurret.AmmunitionTypesWithCount: This Dictionary defines the default loadout that the game uses. Weapons that are not modified, can be left empty, since this will only affect the Common_BalanceInit.sqf (what weapons the vehicle will have on the start). What weapons to define here must be checked from the game files.
+
+defaultLoadoutOnTurret.AmmunitionTypesWithCount: Through an algorithm, this will be compared to the vanillaGameDefaultLoadoutOnTurret to decide the final weapon loadout for the vehicle upon its spawn. In this case, we replaced the ATK44 cannon with M242 cannon for faster fire rate and more ammunition to make the vehicle more viable.
+
+turretPos: Can be checked from the game files. Is not needed when defining ammunition to not be on the turret itself.
+
+inGameFactoryLevel: Currently only have function for commenting purposes, in the future we might add automatic unit generation for SQF code and sorting them according to their price and factory level more properly.
+
+weaponsOnTheTurretToRemoveUntilFactoryLevelOnAVehicle: Will be used for Common_BalanceInit.sqf to remove certain weapons on the vehicle. Define weapon name and it's level for it to be available here for the Dictionary. Multiple weapons are not supported at the moment (and probably not needed at least yet), functionality for this may be added later.
+Here's an example output of that variable config:
+```sqf
+// Pandur [LF3]
+case "Pandur2_ACR": {
+_currentFactoryLevel = ((side group player) Call WFBE_CO_FNC_GetSideUpgrades) select WFBE_UP_LIGHT;
+if (_currentFactoryLevel < 4) then {
+    _this removeWeaponTurret ["SpikeLauncher_ACR", [0]];
+};
+```
+
+producedFromFactoryType: If you are using the weaponsOnTheTurretToRemoveUntilFactoryLevelOnAVehicle Dictionary which is documented above, this is important, asides from the usage in the comments that are generated. It defines in what factory the vehicle is produced, so the in the code, for example WFBE_UP_LIGHT or WFBE_UP_HEAVY can be defined to restrict certain weapons under a specific factory updgrade level. In the future we might add code generation features to make this unit a certain level, and add variables like pricing too (right now hardcoded in to SQF codebase configs).
 
 # BaseAircraft.cs
 In the LoadoutManager program, loadouts for aircraft are primarily generated using the BaseAircraft.cs class. This class is an abstract foundation for all types of aircraft and is derived from the BaseVehicle.cs class. It also implements the InterfaceAircraft, encapsulating common behaviors, properties, and methods that are shared across different types of aircraft.
