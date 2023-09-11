@@ -23,18 +23,13 @@ Beyond generating content, [SqfFileGenerator.cs](https://github.com/Miksuu/a2was
 
 # BaseVehicle.cs
 The BaseVehicle.cs class is an abstract base class that encapsulates core functionalities and attributes applicable to all vehicle types in the game. It standardizes common properties like vehicle type, in-game display name, factory level, and production factory type through the implementation of the InterfaceVehicle interface. In addition, this class manages various weapon configurations and loadouts, including conditional weapon removal based on factory level.
-
 The BaseVehicle.cs class plays a vital role in generating the Common_BalanceInit.sqf file. It holds data structures that represent the various types of vehicles and their attributes. These data structures are then processed to create the content for the SQF file, which influences the balance of the game and overall mechanics.
-
 The class includes data structures for managing various attributes and functionalities of vehicles, such as:
 - Weapon Configurations: It holds information on the various weapon types that can be equipped on each vehicle.
 - Loadouts: Manages the specific combinations of weapons and equipment that can be assigned to vehicles.
 - Factory Conditions: Includes logic for conditional weapon removal based on factory levels, affecting what can be produced in the game.
-
 ## Example of a class that derives from BaseVehicle.cs (PANDUR.cs)
-
 The PANDUR.cs class is a concrete implementation that extends from the BaseGroundVehicle class. It specializes in defining the attributes and configurations specific to the Pandur vehicle in the game.
-
 ```cs
 public class PANDUR : BaseGroundVehicle
 {
@@ -42,7 +37,6 @@ public class PANDUR : BaseGroundVehicle
     {
         VehicleType = VehicleType.PANDUR;
         inGameDisplayName = "Pandur";
-
         base.vanillaGameDefaultLoadoutOnTurret.AmmunitionTypesWithCount = new Dictionary<AmmunitionType, int>
             {
                 { AmmunitionType.ATK44HE, 2},
@@ -53,11 +47,9 @@ public class PANDUR : BaseGroundVehicle
                 { AmmunitionType.TWOHUNDREDTENROUND25MMM242APDS, 2},
                 { AmmunitionType.TWOHUNDREDTENROUND25MMM242HEI, 2},
             };
-
         turretPos = 0;
         inGameFactoryLevel = 3;
         producedFromFactoryType = FactoryType.LIGHTFACTORY;
-
         weaponsOnTheTurretToRemoveUntilFactoryLevelOnAVehicle = new Dictionary<WeaponType, int>
         {
             {WeaponType.SPIKELAUNCHER, 4},
@@ -67,19 +59,19 @@ public class PANDUR : BaseGroundVehicle
 ```
 Here are some of the key properties set within the PANDUR.cs class:
 
-VehicleType: This is set to VehicleType.PANDUR, specifying the type of the vehicle.
-
+`VehicleType`: This is set to `VehicleType.PANDUR`, specifying the type of the vehicle.
 inGameDisplayName: The in-game display name for this vehicle is set to "Pandur". Right now, this is only used for displaying the comment that is generated for the SQF code.
 
-vanillaGameDefaultLoadoutOnTurret.AmmunitionTypesWithCount: This Dictionary defines the default loadout that the game uses. Weapons that are not modified, can be left empty, since this will only affect the Common_BalanceInit.sqf (what weapons the vehicle will have on the start). What weapons to define here must be checked from the game files.
+vanillaGameDefaultLoadoutOnTurret.AmmunitionTypesWithCount: This Dictionary defines the default loadout that the game uses. Weapons that are not modified, can be left empty, since this will only affect the Common_BalanceInit.sqf (what weapons the vehicle will have on the start). The weapons to define here should be verified using the game files.
 
-defaultLoadoutOnTurret.AmmunitionTypesWithCount: Through an algorithm, this will be compared to the vanillaGameDefaultLoadoutOnTurret to decide the final weapon loadout for the vehicle upon its spawn. In this case, we replaced the ATK44 cannon with M242 cannon for faster fire rate and more ammunition to make the vehicle more viable.
+defaultLoadoutOnTurret.AmmunitionTypesWithCount: Through an algorithm, this will be compared to the vanillaGameDefaultLoadoutOnTurret to decide the final weapon loadout for the vehicle upon its spawn. In this case, we replaced the ATK44 cannon with the M242 cannon. This change was made to improve the vehicle's fire rate and increase its ammunition, thus making it more viable.
 
 turretPos: Can be checked from the game files. Is not needed when defining ammunition to not be on the turret itself.
 
 inGameFactoryLevel: Currently only have function for commenting purposes, in the future we might add automatic unit generation for SQF code and sorting them according to their price and factory level more properly.
 
 weaponsOnTheTurretToRemoveUntilFactoryLevelOnAVehicle: Will be used for Common_BalanceInit.sqf to remove certain weapons on the vehicle. Define weapon name and it's level for it to be available here for the Dictionary. Multiple weapons are not supported at the moment (and probably not needed at least yet), functionality for this may be added later.
+
 Here's an example output of that variable config:
 ```sqf
 // Pandur [LF3]
