@@ -76,9 +76,16 @@ Here's an example output of that variable config:
 ```sqf
 // Pandur [LF3]
 case "Pandur2_ACR": {
-_currentFactoryLevel = ((side group player) Call WFBE_CO_FNC_GetSideUpgrades) select WFBE_UP_LIGHT;
-if (_currentFactoryLevel < 4) then {
-    _this removeWeaponTurret ["SpikeLauncher_ACR", [0]];
+    _this removeMagazineTurret ["140Rnd_30mm_ATKMK44_HE_ACR", [0]];
+    _this removeMagazineTurret ["60Rnd_30mm_ATKMK44_AP_ACR", [0]];
+    _this removeWeaponTurret ["ATKMK44_ACR", [0]];
+    _this addMagazineTurret ["210Rnd_25mm_M242_APDS", [0]];
+    _this addMagazineTurret ["210Rnd_25mm_M242_HEI", [0]];
+    _this addWeaponTurret ["M242", [0]];
+    _currentFactoryLevel = ((side group player) Call WFBE_CO_FNC_GetSideUpgrades) select WFBE_UP_LIGHT;
+    if (_currentFactoryLevel < 4) then {
+        _this removeWeaponTurret ["SpikeLauncher_ACR", [0]];
+    };
 };
 ```
 
