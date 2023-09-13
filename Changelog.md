@@ -6,7 +6,7 @@ Check the formatting some of the sentences. Especially when mentioning the playe
 
 
 # v10092023 (Marty)
-MHQ/HQ WRECK marking is here ! @everyone
+**MHQ/HQ WRECK marking is here ! @everyone**
 
 Now, when the HQ or MHQ gets destroyed, their wrecks will show up on the map for your teammates, but not to the other team.
 This makes it easier to find the wreckage for potential repairs. The marking will be easy to spot on the map and won't go away until the MHQ is repaired or a new one is purchased at a town depot.
