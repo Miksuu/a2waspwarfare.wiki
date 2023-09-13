@@ -15,6 +15,8 @@ Thanks also to @Miksuu to get the mission project up to date on git and for fixi
 
 ENJOY
 
+![](https://cdn.discordapp.com/attachments/1116268624458547261/1151597893304721558/image.png)
+
 
 # v09092023 (Marty)
 
