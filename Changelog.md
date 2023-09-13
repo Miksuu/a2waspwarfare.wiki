@@ -397,7 +397,7 @@ Thanks @cleinstein and 0=1 for the bug report.
 ![](https://cdn.discordapp.com/attachments/1116268624458547261/1131992222372483072/image.png)
 ![](https://cdn.discordapp.com/attachments/1116268624458547261/1131992222624120994/image.png)
 
-# v18072023 (Miksuu):
+# v18072023 (Miksuu)
 
 **-- Possibly fixed a rare runtime error of base defences not manning**
 > I imported a script from v50 version (Arma 3 mission by Spayker) that from my understanding of the code should fix this error. When headless client is working properly, the defences should be manned just like before (by units to running to them from the barracks). Otherwise without the HC, defences will be instantly manned. Since the bug was almost impossible to reproduce, let me know if it doesn't suddenly work and I'll check the log. Thanks. 
