@@ -4,6 +4,18 @@ Todo:
 
 Check the formatting some of the sentences. Especially when mentioning the player who reported the bug/suggested a feature.
 
+
+#v10092023 (Marty)
+MHQ/HQ WRECK marking is here ! @everyone
+
+Now, when the HQ or MHQ gets destroyed, their wrecks will show up on the map for your teammates, but not to the other team.
+This makes it easier to find the wreckage for potential repairs. The marking will be easy to spot on the map and won't go away until the MHQ is repaired or a new one is purchased at a town depot.
+
+Thanks also to @Miksuu to get the mission project up to date on git and for fixing some bugs in this new patch !
+
+ENJOY
+
+
 # v09092023 (Marty)
 
 We have made some improvements to the nuclear strike (ICBM) system, incorporating essential features for an even more immersive and strategic gaming experience. Here is an overview of the key enhancements:
