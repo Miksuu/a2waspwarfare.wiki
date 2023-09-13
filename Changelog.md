@@ -5,7 +5,7 @@ Todo:
 Check the formatting some of the sentences. Especially when mentioning the player who reported the bug/suggested a feature.
 
 
-#v10092023 (Marty)
+# v10092023 (Marty)
 MHQ/HQ WRECK marking is here ! @everyone
 
 Now, when the HQ or MHQ gets destroyed, their wrecks will show up on the map for your teammates, but not to the other team.
