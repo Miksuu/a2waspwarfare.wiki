@@ -5,6 +5,34 @@ Todo:
 Check the formatting some of the sentences. Especially when mentioning the player who reported the bug/suggested a feature.
 
 
+# v15092023 (Marty, Miksuu)
+
+Another update again! As you all wanted, we're excited to introduce others greats update to enhance the server's gameplay experience! These improvements are aimed at the following aspects:
+
+1. **ARTY Mark on the Map:**
+   - When a player calls in artillery support, a distinctive marker with the player's name is now visible on the map.
+   - An audio message, supporting multiple languages, is broadcast to all players on the same team when artillery support is requested. 
+   - After the cooldown period for artillery, the player who made the call will receive a notification in the form of a multilingual hint message.
+   - Audio messages are available in three different languages based on the faction you are playing with: American, Russian, and Arabic for the Takistanish faction.
+   - The marker is automatically removed once the artillery support mission is completed. To enhance reliability, it will be removed automatically after 80 seconds.
+
+2. **Multiple ICBM Markers:**
+   - Multiple ICBM markers are now possible and will only be visible to the side that launches them. As with the previous patch, both teams will receive specific audio and text messages.
+
+3. **Bug Fixes and Technical Improvements:**
+   - The HQ wreck marker now spawns correctly on the server.
+   - The ICBM message code has been refactored, introducing a magic function to easily send audio and text messages to one side.
+   - The log content can now be activated or deactivated using comments for the `WF_LOG_CONTENT` constant in `version.sqf`. This setting is also mentioned in the log file at the beginning of the script mission, indicating whether it is activated or not.
+
+We hope these updates enhance your gaming experience. Enjoy the improved gameplay in this latest version! Another update announcement for this patch about @miksuu's part is coming very soon!
+
+![](https://cdn.discordapp.com/attachments/1116268624458547261/1151868740657487932/image.png)
+https://cdn.discordapp.com/attachments/1116268624458547261/1151868741060153415/ARTY_warning_Friendly_message_russian_v1.ogg
+https://cdn.discordapp.com/attachments/1116268624458547261/1151868741458595890/ARTY_warning_Friendly_message_v3.ogg
+https://cdn.discordapp.com/attachments/1116268624458547261/1151868741903196332/ARTY_warning_Friendly_message_arabic_v1.ogg
+
+[Add Miksuu's part here]
+
 # v10092023 (Marty)
 **MHQ/HQ WRECK marking is here ! @everyone**
 
