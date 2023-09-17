@@ -30,11 +30,18 @@ Upgrade level: **AF5**
 Cost: **49999$** (subject to change with feedback)
 ### Loadouts:
 Pylon amount: **4**
+
 R-73 (missile script included)
+
 GBU-12 (limited to 2)
+
 Ataka-V (limited to 4)
 
+
 **Remember, you can use the afterburner option in the scroll menu, making this the fastest and the highest accelerating jet in the game right now. This consumes a lot fuel though!**
+
+![image](https://github.com/Miksuu/a2waspwarfare/assets/39275678/096d637a-9921-4e1f-98a6-902479b0aff2)
+![image](https://github.com/Miksuu/a2waspwarfare/assets/39275678/c9c714ea-aa5e-4353-823f-c207f5c56156)
 
 # v16092023 (Miksuu)
 
