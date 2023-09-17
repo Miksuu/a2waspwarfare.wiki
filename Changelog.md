@@ -1,9 +1,47 @@
 Here you can find the changelogs for the released patches (from our [Discord](https://discord.gg/7QcCKVmrcV))
 
 Todo:
-
 Check the formatting some of the sentences. Especially when mentioning the player who reported the bug/suggested a feature.
 
+# V9 MODPACK Changelog (Miksuu)
+(merged to v16092023: https://discord.com/channels/440257265941872660/1116268624458547261/1152932725230149713)
+Available to download at #event-mods ! (For this Sundays and and next weeks Mondays mod event)
+
+## Extending the LoadoutManager tool to support adding modded vehicles in to the game more easily
+We now have ability to add any mod vehicle (that is not in a broken state) to the game in less than 15-30min, configuring its loadouts and testing, including automatic copy to all the modded terrains. First vehicle added is MiG-21MF, that is currently available to play on event that is going on the server right now. (more info below!)
+
+Since the adding of the new vehicles is so easy now, next weekend I plan to host V10 modpack event (possibly with the huge 50x50km PMC desert terrain) with Air War Event parameters, for a day. This way we can add several new vehicles to the modded terrains with little effort. If you want to see some specific vehicle added in to the game, let me know. The mod preferably shouldn't produce any errors on the error log, so it can be added easily. List of available mods can be found here: http://www.armedassault.info/index.php?s=31e7b3bb56f768ddd4d608e5166718f7&game=1&cat=addons&era=0&type=0&sort=download&order=desc&page=1 (if the site goes down, I have them all backed up ;) ) If you have any loadout ideas for that vehicle, let me know so we can make each of the vehicles unique!
+
+## Added Taviana map to the modpack
+Due to a bug in the mod itself (or a configuration error by me), the map can not be run simultaneously with other maps on the server without causing a crash. I will attempt to fix this later so it can be put in to normal rotation with other maps. Because of this, we will only run the map on the Sunday, while on Monday the other mod maps will be run in a rotation.
+
+We are aware that there are some issues with pathfinding with AI on this map, and I plan to fix them later. The map could be made more suitable for CTI by adding land bridge between the islands, so AI can cross the island even though the bridge is destroyed.
+
+Vote will be added later, if the crashing issue with other maps isn't fixed, that if we want to run this map every 4-8 weeks or so, for one day during the event.
+
+Screenshot of the map (deadspawns are at Otok island, do not enter there! marker will be added for next time),
+with a gameplay video from 2020 can be found below:
+![image](https://github.com/Miksuu/a2waspwarfare/assets/39275678/ae031ff4-f990-467f-a984-daa1baa3426c)
+https://www.youtube.com/watch?v=nXQWt6MJjpQ
+
+## Added MiG-21MF to all of the modded maps
+Faction: **:opfor_icon: OPFOR**
+Upgrade level: **AF5**
+Cost: **49999$** (subject to change with feedback)
+### Loadouts:
+Pylon amount: **4**
+R-73 (missile script included)
+GBU-12 (limited to 2)
+Ataka-V (limited to 4)
+
+**Remember, you can use the afterburner option in the scroll menu, making this the fastest and the highest accelerating jet in the game right now. This consumes a lot fuel though!**
+
+# v16092023 (Miksuu)
+
+-- Some more refactoring of the mission, removed Core_Units directory from the blacklist (those files are now identical between Chernarus and Takistan, only seperated by @marty0007 's variable that he added earlier). These files control what units each of the factions get.
+-- Added IS_mod_map_dependant variable for every single map (it's off on Chernarus and on Takistan). This way we can add mod vehicle definitions to Chernarus and they will get copied to every single map (but still are effective only on the modded maps). Vehicles affected as of V9 modpack: MiG-21 (more to come!).
+-- Mod pack version is now visible on the welcome message that appears on the right hand side.** If you see that it is updated and you haven't downloaded the new modpack, it means that it is available on our Discord, and will be required for our next event.
+**
 
 # v15092023 (Marty, Miksuu)
 
@@ -31,7 +69,13 @@ https://cdn.discordapp.com/attachments/1116268624458547261/1151868741060153415/A
 https://cdn.discordapp.com/attachments/1116268624458547261/1151868741458595890/ARTY_warning_Friendly_message_v3.ogg
 https://cdn.discordapp.com/attachments/1116268624458547261/1151868741903196332/ARTY_warning_Friendly_message_arabic_v1.ogg
 
-[Add Miksuu's part here]
+**continuation to the v15092023 patch notes:** (Miksuu)
+-- Huge refactoring of the missions Cherno and Takistan files are now very similar
+-- Added a feature to the LoadoutManager for it to copy almost all files (some blacklisted, we'll reduce this list later) from Chernarus to Takistan (and these are cloned to the event maps automatically, just like before)
+
+These changes will make development for our contributors very easy since most of the time, they need to edit Chernarus. However, it is a huge refactoring change for the whole mission (since there was many differences between Takistan and Chernarus). 
+
+Although it's tested quite well, **let us know if you notice any small bugs in the mission, or something's just off.** I will keep you posted when I do refactoring the missions until the point they are identical (excluding the factions and mission.sqm file), but yet still the same way they are right now for the player.
 
 # v10092023 (Marty)
 **MHQ/HQ WRECK marking is here ! @everyone**
