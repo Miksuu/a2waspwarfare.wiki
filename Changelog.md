@@ -3,25 +3,6 @@ Here you can find the changelogs for the released patches (from our [Discord](ht
 Todo:
 Check the formatting some of the sentences. Especially when mentioning the player who reported the bug/suggested a feature.
 
-
-# v19092023 (Marty, Miksuu)
-@marty0007:
-1. **Headquarters Wreck Marker Update:**
-   The symbol showing a wreck HQ is now updated when the team moves it using a helicopter transport.
-
-2. **ICBM Language Fix:**
-   If an intercontinental ballistic missile is launched, each player will now receive messages in their preferred language set in Arma 2: Operation Arrowhead.
-
-3. **Artillery Language Fix:**
-   When a player calls for artillery support, all players will now receive messages in their chosen language set in Arma 2: Operation Arrowhead.
-
-4. **Technical aspects:**
-   The magic function WF_sendMessage can take a 4th parameter in case of compile string to generate multi-language message.
-
-@miksuu:
-- Added regular Mi-8 available to buy from the hangars for the OPFOR (just like BLUFOR has MV-22 available as airlifter from there)
-- Reduced wildcat price from $29692 to $24692
-
 # v22092023 (Marty, Miksuu)
 @marty0007:
 1. Fixed gear menu template selection error (see Trello card 'Bug When Buying Gear').
@@ -42,6 +23,24 @@ Big props to @marty0007 for the fixes! These QoL changes are just way too awesom
 Since the aircraft I intended to add tomorrows event (modded V10 air event on Taviana with new air vehicles) were bugged, not balanced at all (sidewinders didn't kill them with one shot), I postponed the event possibly to next week (will be decided later). 
 On the other hand, today I went back to developing the main mission itself, so a lot of updates are coming to the mission (already in testing, below on the image) in the next few days! However, I need your feedback on this: https://discord.com/channels/440257265941872660/445631540513210379/1155144257947041943 (upcoming arty reload changes).
 As a reminder, features that have the most effect on the gameplay while having a fast implementation time will be prioritised. Thanks!
+
+# v19092023 (Marty, Miksuu)
+@marty0007:
+1. **Headquarters Wreck Marker Update:**
+   The symbol showing a wreck HQ is now updated when the team moves it using a helicopter transport.
+
+2. **ICBM Language Fix:**
+   If an intercontinental ballistic missile is launched, each player will now receive messages in their preferred language set in Arma 2: Operation Arrowhead.
+
+3. **Artillery Language Fix:**
+   When a player calls for artillery support, all players will now receive messages in their chosen language set in Arma 2: Operation Arrowhead.
+
+4. **Technical aspects:**
+   The magic function WF_sendMessage can take a 4th parameter in case of compile string to generate multi-language message.
+
+@miksuu:
+- Added regular Mi-8 available to buy from the hangars for the OPFOR (just like BLUFOR has MV-22 available as airlifter from there)
+- Reduced wildcat price from $29692 to $24692
 
 # V9 MODPACK Changelog (Miksuu)
 (merged to v16092023: https://discord.com/channels/440257265941872660/1116268624458547261/1152932725230149713)
