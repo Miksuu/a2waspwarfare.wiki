@@ -50,6 +50,10 @@ Server will update when the round ends or at tomorrow morning.
 
 **- [Voted] Added airlift capability to AN-2. Enjoy the meming with it such as a anti-aircraft platform [Image 3]** https://discord.com/channels/440257265941872660/1116365031228063755/1131988813363806238
 
+![image](https://github.com/Miksuu/a2waspwarfare/assets/39275678/cd087647-b056-41c7-8ec6-02e084eb4a93)
+![image](https://github.com/Miksuu/a2waspwarfare/assets/39275678/9886f141-06d1-4230-8f7c-bff94f05a8e5)
+![image](https://github.com/Miksuu/a2waspwarfare/assets/39275678/252f8c9b-b82b-4a9c-ae11-274bf8ae6a7c)
+
 # v22092023 (Marty, Miksuu)
 @marty0007:
 1. Fixed gear menu template selection error (see Trello card 'Bug When Buying Gear').
