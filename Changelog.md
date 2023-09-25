@@ -3,6 +3,53 @@ Here you can find the changelogs for the released patches (from our [Discord](ht
 Todo:
 Check the formatting some of the sentences. Especially when mentioning the player who reported the bug/suggested a feature.
 
+||@everyone Hello again KKomrades :stalin_ping: ||
+Server will update when the round ends or at tomorrow morning.
+
+# v25092023 (Marty, Miksuu)
+**Marty's changes: **
+- **The money transfer** list and the advanced transfer displayed only players and not bots now [Images 1 & 2]
+- **Added a better notice to the center of the screen and a new sound when your artillery is off the cooldown**
+- **Fixed errors regarding BIS_CONTROL_CAM**
+- **For the developers:** complete refactoring of the magic function "createMarker" that can handle now object or coordinate positions as string. When the function get an object, the marker position will be automatically updated. Easy to use.
+ 
+**Miksuu's changes: **
+**- [Bug Fix] Reverted changes of Common_SortByDistance.sqf script that most likely caused the crash on the server yesterday. It will be fixed at a later date so resistance can roam the map again.**
+
+**- [Bug Fix] Fixed upgrade notice grammar error, added more proper translations at the same time**
+
+**- [Balancing/Voted] Added new artillery upgrade levels and reworked the costs, and cooldown times for each of the upgrade levels** https://discord.com/channels/440257265941872660/1116365031228063755/1131988965419921428
+(although the last level with 200sec was added, but it can be very easily removed if it gets negative feedback)
+> New levels:
+> Level = cooldown - cost in supplies - upgrade time. 
+> - Level 0 = 500 seconds - 0 - 0
+> - Level 1 = 450 seconds - 800 - 40
+> - Level 2 = 400 seconds - 1400 - 70
+> - Level 3 = 350 seconds - 2200 - 100
+> - Level 4 = 300 seconds - 3700- 130
+> - Level 5 = 250 seconds - 6100 - 160
+> - Level 6 = 200 seconds - 10000 - 190
+> 
+> These levels might require further tuning based on your feedback after you have tried it on the server, so please provide it in #balancing_discussion !
+
+**- [Balancing/Voted] Raised the price of Stryker MC from $4200 to $4800**  https://discord.com/channels/440257265941872660/1116365031228063755/1131988857823428658
+
+**- [Balancing/QoL] ICBM supply cost reduced to 49500 from 50000 to allow players still deploy/undeploy HQ when they run the upgrade before the next supply tick**
+
+**- [Balancing/QoL] Lowered Airlift upgrade time from 45 to 30 to allow players buy lift-capable AF1/AF2 helicopter while the upgrade is running and still get the airlift feature to that helicopter when it's ready at 100% certainty **
+
+**- [QoL] Changed artillery notice marker text format to: ARTY [PlayerName], reducing unnecessary clutter on the map**
+
+**- [QoL] Used different sign on the artillery notice marker to differentiate it from the ICBM warning marker (the color will stay red)**
+
+**- [QoL] Increased sound levels of all the new warning sound effects (ICBM/Arty), making them more hearable when there are loud effects around the player (e.g. when operating a tank, flying a plane or getting hit by artillery)**
+> We will be continiously improving the sound mix, since there is a lot of them in the game now. Appropriate feedback is appreciated!
+
+**- [QoL] Raised reptruck time to disappear by twice as much (just like Ambulances)**
+> Sometimes on the repair truck paradrop, depending where you call it and on the RNG where the lift vehicle will spawn, you couldn't receive it in time so we added this.
+
+**- [Voted] Added airlift capability to AN-2. Enjoy the meming with it such as a anti-aircraft platform [Image 3]** https://discord.com/channels/440257265941872660/1116365031228063755/1131988813363806238
+
 # v22092023 (Marty, Miksuu)
 @marty0007:
 1. Fixed gear menu template selection error (see Trello card 'Bug When Buying Gear').
