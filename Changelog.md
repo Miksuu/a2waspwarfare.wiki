@@ -3,10 +3,57 @@ Here you can find the changelogs for the released patches (from our [Discord](ht
 Todo:
 Check the formatting some of the sentences. Especially when mentioning the player who reported the bug/suggested a feature.
 
+# v26102023 (Net_2, Miksuu)
+-- Changed player and units markers and their colors (see welcome message when you join)
+
+-- Updated player kills and bounty calculations
+
+-- Decreased server desync with under-the-hood changes - let us know if desync improves from now on!
+
+-- Changed end game music to @ezcoo's old ones like "America, Fuck Yeah"
+
+-- Updated welcome message on the server
+
+-- Added helpful hint for newly assigned commander
+
+-- Added increasing repair costs for HQ (**S 25000**, **S 40000**, **S 49500**) - it can be repaired 3 times now (in addition to buying it once)
+
+-- Added helpful hints for (most) special vehicles when you select them in Buy Units menu
+
+-- Driver slot in AI vehicles is disabled by default now
+
+-- Added supply missions/runs for the support class (old Spec Ops)
+Note that at#rules rule 14 has been added:
+``14. Duping supply run missions is not allowed. (This will be monitored regularly and if someone exploits the feature, they'll receive a ban.)``
+
+-- Players spawn on latest built **production factory** when joining the game (CC, AAR, SP is excluded now)
+
+-- Disabled the currently bugged HQ wreck marker
+This will be fixed at later date and the marker will be reintroduced
+
+-- Decreased sound levels of the artillery call
+
+-- Increased volume of the artillery ready sound which comes when the cooldown is over
+
+-- Increased the afk warning timer from **30 seconds** to **120 seconds**
+
+-- Decreased Ural Zu23 price from **$1750** to **$1100** (and make construction time 20 seconds)
+
+-- Added snipers to the town center depots at barracks level 2
+
+-- Fixed MiG-21 display name on the radar and now new vehicles will automatically have this feature on them, which helps to speed up the development when adding new vehicles in to the game.
+
+Please note that Rule 1 has been modified to:
+Missile usage is restricted to situations where the player has a direct line of sight to the target. Exploiting game mechanics to glitch missiles is strictly prohibited. Lofting missiles is permitted under specific conditions: when behind a hill but still having a direct line of sight to the target; when having a height advantage that allows seeing the target behind an obstacle; or when both the player and the target are near obstructions like a treeline.
+
+If you have any issues with the patch let me know, since it's a big codebase merge with the @ezcoo's old code.
+
+
+# v25092023 (Marty, Miksuu)
+
 ||@everyone Hello again KKomrades :stalin_ping: ||
 Server will update when the round ends or at tomorrow morning.
 
-# v25092023 (Marty, Miksuu)
 **Marty's changes: **
 - **The money transfer** list and the advanced transfer displayed only players and not bots now [Images 1 & 2]
 - **Added a better notice to the center of the screen and a new sound when your artillery is off the cooldown**
