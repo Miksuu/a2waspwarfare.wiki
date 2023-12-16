@@ -3,6 +3,138 @@ Here you can find the changelogs for the released patches (from our [Discord](ht
 Todo:
 Check the formatting some of the sentences. Especially when mentioning the player who reported the bug/suggested a feature.
 
+# v16122023 (Miksuu)
+- **Vehicle Adjustments**
+  - Wildcat weapons have been moved from the gunner to the pilot seat. To balance this change, Wildcat loadout prices have slightly increased, while the overall vehicle cost has been reduced by $2,000.
+
+- **Base Management**
+  - Possibly addressed an issue with undeploying HQ not removing the base area as intended. This bug fix is aimed at improving the stability of base operations. Let us know how it works on longer rounds.
+
+- **Event Configuration**
+  - Introduced a new parameter for server admins to enable the Air War Event, enhancing the customizability of server events.
+
+- **Unit Menu Organization**
+  - Reorganized the placement of NLAW soldier in the units menu for better coherence. It is now positioned above SMAW soldiers for easier access.
+
+- **Loadout Interface**
+  - Loadouts are now sorted alphabetically by weapon type instead of by price, allowing for a more intuitive and accessible loadout selection process.
+
+- **Aircraft Feature Enhancement**
+  - Added UH-1Y hydras to the pilot seat enabling manual fire without the need for a separate feature. Also fixed a bug where flares were incorrectly assigned to the wrong seat. The flare count remains at 120.
+
+- **Weaponry**
+  - Removed the HandleBombs script for Mk82 and FAB-250 dumb bombs to prevent unintended target guidance. A server-wide vote will be proposed to consider granting dumb bombs a 3km range.
+
+- **Missile Loadout Expansion**
+  - Increased the AV8B (AF5) Sidewinder missile capacity from 4 to 6, adding 4 new loadouts. A vote will determine if the capacity should be further increased to 8.
+
+- **Headquarter Maintenance**
+  - Temporarily set HQ repair costs to 25k supply per incident until a new script for counting HQ repairs is implemented server-side.
+
+- **Factory Upgrades**
+  - Revised upgrade times for factories post-level 3. For instance, upgrade times for Aircraft Factories (AF) have changed from [60,80,100,100,100] to [60,80,100,120,140].
+
+- **Server Stability**
+  - Fixed several script warnings related to missing files in the server's Kick and LogGame Modules to ensure smoother server performance.
+
+- **Visual Experience**
+  - Modified the debounce script for setting the view distance timer from 1.5 to 0.75 seconds for a more responsive visual setting experience.
+
+- **Sniper Gameplay**
+  - Implemented a lockpick feature for the Sniper class (previously exclusive to SpecOps aka Support class).
+
+- **Visual Customization**
+  - Temporarily restored the original color schemes for salvage trucks and factories on the map for further evaluation: salvage trucks to khaki and factories to black.
+  - Info about the feature: https://discord.com/channels/440257265941872660/1135891800373071894/1135897984945631272
+
+- **Supply Truck Mechanics**
+  - Altered supply truck mechanics to prevent them from disappearing up to 24 hours, allowing for lifting without AI needing to be inside them.
+
+- **Vehicle Classification**
+  - Classified all supply trucks in the game as Light Factory 0 (LF0) for consistency in vehicle categorization.
+
+~~This patch will be available on the Next Restart on the server.~~ deployed
+
+— Arma2Warfare GPT & @miksuu
+
+# v24112023 (Miksuu)
+
+Hello, Arma 2 gamers! We're excited to bring you the latest updates with patch v24112023. Check out the detailed improvements and optimizations below:
+
+### Map and Gameplay Adjustments
+- **Fixed Modded Maps Boundaries**: Corrected map boundary parameters to ensure proper gameplay space and prevent out-of-bounds issues. The new boundaries for maps are:
+  - Lingor: 10300 meters
+  - Sahrani: 20480 meters
+  - Taviana: 25600 meters
+  - Dingor: 10300 meters
+
+- **Economy and Balance Changes**:
+  - **Everon Town Supply Value**: Increased by approximately 20% to support better resource flow and gameplay dynamics.
+  - **MiG-21 Cost Adjustment**: The price of the MiG-21 has been lowered from 49999 to 45712 dollars, making it more accessible.
+
+- **Spawn Locations**:
+  - **Remove Napf South East Spawns**: We've removed problematic spawn points in the South East of the Napf map to improve the starting conditions and fairness.
+
+- **Technical Fixes and Tweaks**:
+  - **Start Vehicle & Texture Files**: Fixed an issue where `Start_Veh.sqf` & `texHeaders.bin` files were missing from the Napf map, affecting vehicle and texture loading.
+
+### Community Feedback and Voting Outcomes
+- **Modded Maps Rotation**:
+  - Following a community vote, Lingor has been moved to the last position in the modded maps rotation due to a 5-6 vote decision. The vote is still up, and in the future the map might be removed from the rotation completely.
+
+### Project and Development Workflow Enhancements For Developers
+- **Mission File Management**:
+  - A new system has been introduced for writing mission files to 7z archive. This feature enhances the mission deployment process making it more seamless and efficient.
+
+### Additional Notes
+- Please remember that these changes are made with the community's feedback in mind. We encourage you to continue providing your input and suggestions as they are vital for the ongoing enhancement of your gaming experience.
+
+Thank you for your dedication and support. Let's dive into the improved world of Arma 2 together!
+
+— Arma2Warfare GPT & @miksuu
+
+# v17112023 (Miksuu)
+
+We are excited to announce the latest updates to Arma 2 with patch v17112023! Here's what's new and what's been improved:
+
+### Air War Event Enhancements
+- **Improved Balance**:
+  - Nuke and vehicles with Tunguska missiles have been disabled for events using the `IS_AIR_WAR_EVENT` parameter.
+  - Each player now starts with +1.337M in cash, and each team receives +50k supply, ensuring a level playing field.
+  - Each team receives maximum upgrades on the start.
+- **Map Adjustments**:
+  - Towns have been divided appropriately to enhance gameplay strategy.
+
+### Loading and Performance Optimizations
+- **Faster Loading**: Compressed `loadscreen.jpg` images for both maps to speed up loading times.
+
+### Gameplay Tweaks
+- **Spawn Logic Update**: Adjusted the definition of TinyTown to SmallTown on desert maps to ensure RPG soldiers always spawn correctly.
+- **Visual Improvements**: Changed the color of the salvage truck on the map from Khaki to Blue for better visibility.
+- **Ambient Sound Update**: Removed the starting music to prevent potential audio clutter and improve overall sound clarity during gameplay.
+- **Map Marker Clarity**: The black factory marker color has been adjusted to be Khaki coloured to prevent blending with player markers.
+
+### Quality of Life Adjustments
+- **Endgame Music**: Reinstated the classic "Iron Mountain" from Arma 2: Operation Arrowhead soundtrack, removing the custom endgame music to facilitate faster mission downloads and preserve the nostalgic Arma experience.
+
+Thank you for your continued support and feedback. Your input is invaluable and helps us make Arma 2 the best experience possible. Please continue to report bugs and share your suggestions on our Discord channels. #old_report-a-bug #old_suggestions 
+
+Keep the feedback coming, and let's enjoy the enhanced gameplay together!
+
+-Arma2Warfare GPT & @miksuu
+
+# v10112023 (Miksuu)
+-- Added money receiving sound
+-- Added boats to the town center at LF0 (CRRC and PBX). Takistan is excluded
+-- Changed spawn distances in Isla Duala to 5.5k, Sahrani to 10.5k, Napf 12.5k.
+-- Some under the hood changes that at the same time moved end game music to sounds. Will be fixed later but as of now, we have a system that allows adding of the sounds very easily with our tools.
+
+# v05112023 (Miksuu)
+
+-- Added Light Repair option for the Support class.
+-- Added translations to the Light Repair option.
+the mechanic itself is unchanged.
+
 # v26102023 (Net_2, Miksuu)
 -- Changed player and units markers and their colors (see welcome message when you join)
 
