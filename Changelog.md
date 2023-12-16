@@ -39,13 +39,13 @@ Check the formatting some of the sentences. Especially when mentioning the playe
 
 - **Visual Experience**
   - Modified the debounce script for setting the view distance timer from 1.5 to 0.75 seconds for a more responsive visual setting experience.
+  - Info about the feature: https://discord.com/channels/440257265941872660/1135891800373071894/1135897984945631272
 
 - **Sniper Gameplay**
   - Implemented a lockpick feature for the Sniper class (previously exclusive to SpecOps aka Support class).
 
 - **Visual Customization**
   - Temporarily restored the original color schemes for salvage trucks and factories on the map for further evaluation: salvage trucks to khaki and factories to black.
-  - Info about the feature: https://discord.com/channels/440257265941872660/1135891800373071894/1135897984945631272
 
 - **Supply Truck Mechanics**
   - Altered supply truck mechanics to prevent them from disappearing up to 24 hours, allowing for lifting without AI needing to be inside them.
