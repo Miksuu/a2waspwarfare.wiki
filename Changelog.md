@@ -5,7 +5,7 @@ Check the formatting some of the sentences. Especially when mentioning the playe
 
 # v04032024 (Marty, Miksuu)
 
-- Fixed the issue with the HQ wreck marker not appearing correctly after being moved. The HQ wreck marker has been reintroduced and updated by @marty0007. However it needs testing with many players, so please report any issues observed with it, thanks!
+- The HQ wreck marker is put back as it was in September 24th 2023. The update marker when HQ is moved by a player is not yet implemented in order to keep it simple for test purpose (by @marty0007 )
 - Removed the task system from the mission to remove clutter from the UI.
 - Added debug lines to investigate the occasional base area limit bug. If you encounter this issue, please report it on Discord with a timestamp and, if possible, screenshots or video of the base setup.
 - Implemented debug lines to monitor the total number of groups and AI units in the game. This change aims to identify and eliminate possible "ghost" groups that may cause lag, especially after increasing the server's processing power with the latest configuration change. If you notice consistent low server FPS that does not recover to approximately 45-48, please report it for further investigation.
