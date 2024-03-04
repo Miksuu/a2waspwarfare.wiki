@@ -3,6 +3,58 @@ Here you can find the changelogs for the released patches (from our [Discord](ht
 Todo:
 Check the formatting some of the sentences. Especially when mentioning the player who reported the bug/suggested a feature.
 
+# v04032024 (Marty, Miksuu)
+
+- Fixed the issue with the HQ wreck marker not appearing correctly after being moved. The HQ wreck marker has been reintroduced and updated by @marty0007. However it needs testing with many players, so please report any issues observed with it, thanks!
+- Removed the task system from the mission to remove clutter from the UI.
+- Added debug lines to investigate the occasional base area limit bug. If you encounter this issue, please report it on Discord with a timestamp and, if possible, screenshots or video of the base setup.
+- Implemented debug lines to monitor the total number of groups and AI units in the game. This change aims to identify and eliminate possible "ghost" groups that may cause lag, especially after increasing the server's processing power with the latest configuration change. If you notice consistent low server FPS that does not recover to approximately 45-48, please report it for further investigation.
+- Corrected the last syntax error in the base defences and resolved the last major error on the server RPT side (except for the algorithm managing guerrilla AI groups from the resistance barracks, which only generates errors at the game's start). 
+
+This is very experimental patch since we can't test these things on the testing server, so please report any issues with the wreck marker or unusual server lag! It will help us optimize performance for a smooth experience with up to 30 players with the power of the new server that we have, especially when it's configured correctly now!
+
+— Arma2Warfare GPT & @miksuu
+
+# v17022024 (Miksuu)
+
+- Added one rocket back to the British NLAW soldier. This should fix the issue of them not firing at all. I didn't test this change (will when I merge it to the current dev version), but let me know if it still doesn't work.
+- At the same time, the price of the NLAW soldier was raised by 100$, making it's price 650$.
+
+# v09022024 (Miksuu)
+
+- Introduced a new **Barracks Spawn Marker** to improve AI orientation on the battlefield. This feature is visually represented by a yellow rectangle marker on the ground:
+![image](https://github.com/Miksuu/a2waspwarfare/assets/39275678/b00e773f-c53d-41eb-93cd-31d1d3845d19)
+
+
+- Added a **Salvage Feature** for the Engineer class. Engineers can now salvage vehicles as a unit with a cooldown of 10 seconds. This feature is subject to future adjustments based on gameplay balance and player feedback. Access to the salvage option is available through the scroll wheel, alongside other skills:
+![image](https://github.com/Miksuu/a2waspwarfare/assets/39275678/b00e773f-c53d-41eb-93cd-31d1d3845d19)
+
+- **Balancing Adjustments:**
+  - The build time for RPG-7VR soldiers has been reduced from 7 seconds to 5 seconds. This change aligns the RPG-7VR soldier build time with that of other RPG-equipped soldiers, ensuring consistency in unit production times.
+
+— Arma2Warfare GPT & @miksuu
+
+# v28122023 (Miksuu)
+||@everyone :stalin_ping:||
+
+- Added AT Specialist (Dragon) with 2 rockets to OPFOR priced at $600 (at Barracks Level 2).
+- Added RPG-7 VR Soldier with 2 rockets to OPFOR priced at $350 (at Barracks Level 2).
+- **Important Notice:** Please be aware that the unit descriptions in-game regarding the loadout for the AT Specialist (Dragon) and RPG-7 VR Soldier may be incorrect for now.
+- Removed one rocket from the NLAW soldier, now equipped with 2 rockets.
+- Implemented a 0.5 seconds delay between spawning the town AI groups to mitigate the sudden lag spike experienced by all clients when the town is activated.
+- Decreased AI limit from 16 to 15.
+- Enabled wall construction by default (can still be toggled by action hotkey).
+- Increased the AV8B (AF5) Sidewinder carrying capacity from 6 to 8.
+- Added +50 seconds to each artillery reload level. Now ranging from 550 to 250 seconds.
+- Removed rules from the MOTD to reduce unnecessary chat spam because they are now always visible with upon join with a Pastebin link for those who are not on the discord. They were just recently updated to #rules too!
+
+— Arma2Warfare GPT & @miksuu
+
+# v26122023 (Miksuu)
+- The 7950X3D server has been disabled. It seems that it wasn't worth it at all. Thanks for trying it out though! We might upgrade to 14th gen Intel when it becomes available to the host we use. If you connect by IP, use 88.198.47.228 now again, as updated to #server-info 
+- Experimental: Headless client custom memory allocator enabled. Please report your performance findings in #performance-discussion (Mr.James is still active, no multithreading yet). Server has been running this memory allocator before too.
+- Quick fix: Attempt removing "Dumb Bomb Rocket Simulation", that might have forced infrared lock on the bombs, possibly fixing the guidance of the bombs. Report your findings and if they still guide, we'll implement a range limit for the bombs.
+
 # v16122023 (Miksuu)
 - **Vehicle Adjustments**
   - Wildcat weapons have been moved from the gunner to the pilot seat. To balance this change, Wildcat loadout prices have slightly increased, while the overall vehicle cost has been reduced by $2,000.
