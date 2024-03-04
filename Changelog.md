@@ -23,10 +23,12 @@ This is very experimental patch since we can't test these things on the testing 
 # v09022024 (Miksuu)
 
 - Introduced a new **Barracks Spawn Marker** to improve AI orientation on the battlefield. This feature is visually represented by a yellow rectangle marker on the ground:
+
 ![image](https://github.com/Miksuu/a2waspwarfare/assets/39275678/b00e773f-c53d-41eb-93cd-31d1d3845d19)
 
 
 - Added a **Salvage Feature** for the Engineer class. Engineers can now salvage vehicles as a unit with a cooldown of 10 seconds. This feature is subject to future adjustments based on gameplay balance and player feedback. Access to the salvage option is available through the scroll wheel, alongside other skills:
+
 ![image](https://github.com/Miksuu/a2waspwarfare/assets/39275678/b00e773f-c53d-41eb-93cd-31d1d3845d19)
 
 - **Balancing Adjustments:**
