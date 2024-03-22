@@ -60,8 +60,8 @@ Please provide feedback on the current audio mix of the mission, since it is so 
 
 ![image](https://github.com/Miksuu/a2waspwarfare/assets/39275678/19389f24-09ea-4a84-9af3-b5c6006d0ebf)
 ![image](https://github.com/Miksuu/a2waspwarfare/assets/39275678/25710891-c2ab-43b6-b5b1-104c0441146b)
-https://cdn.discordapp.com/attachments/1116268624458547261/1220557510822330428/irSmokeLevel2Sound.mp4
-https://cdn.discordapp.com/attachments/1116268624458547261/1220557523837255761/newRenderBuildSounds.mp4
+https://cdn.discordapp.com/attachments/1116268624458547261/1220557510822330428/irSmokeLevel2Sound.mp4?ex=660f5fc3&is=65fceac3&hm=fde41a61e49c899af4f9cb63fc669e0a30aeccf7534bf07ab0f1e0a6f7bdadef&
+https://cdn.discordapp.com/attachments/1116268624458547261/1220557523837255761/newRenderBuildSounds.mp4?ex=660f5fc6&is=65fceac6&hm=c84eec575b576fca6cb11b2dd8ffe7b5da4bbcfa282ed3ff567fdce462d76ea0&
 
 # v06032024 (Miksuu)
 
