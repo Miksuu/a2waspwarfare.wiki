@@ -3,6 +3,70 @@ Here you can find the changelogs for the released patches (from our [Discord](ht
 Todo:
 Check the formatting some of the sentences. Especially when mentioning the player who reported the bug/suggested a feature.
 
+# v22032024 (Miksuu, Marty, An-2 is a good plane)
+
+Hello ||@everyone :stalin_ping:||, we have a new patch up on the server.
+
+## Each factory now features a unique build sound and message, enhancing the immersive experience within the game.
+- This feature is displayed in the Command Chat for better visibility. 
+- Check the video below for the demonstration. Also I have posted the sounds below too (excluding service point which is a drill, basically)!
+
+## Implemented additional levels of IR smoke, providing four more charges and a consistent warning for Level 2. Our appreciation goes to @rainbowbier for the extensive testing and valuable feedback on the features mentioned above
+- Video below for demo
+- Looking ahead, we are considering the addition of a toggle feature for the IR smoke effects to switch them on and off while preserving the warning sounds.
+
+## Modifying the script that list the remote camera in order to display only human players and not bots (= empty slots) in the unit camera list (by @marty0007)
+
+## We've introduced the BVP-1 to Opfor HF1 with a price tag of $2,200. Please note that the Bradley vehicle remains as it was in the previous version (by @nonotgulag)
+
+## Significant updates have been rolled out for the Chernarus map, along with minor adjustments to the Takistan map.
+
+- **Deadspawn Overhaul**: Locations of deadspawn points have been reorganized, and a new deadspawn marker introduced for enhanced gameplay clarity.
+- **Starting Positions**: 
+  - Dense forest starting points like **Bor** have been removed to facilitate faster gameplay.
+  - New strategic starting points added in **Kozlovka**, **Pass Sosnovy**, **NW part of the North West Airfield**, **Veresnik hill**, among others.
+  - Superfluous starting points, such as **Devils Castle** and **Krasnostav Airfield**, have been removed.
+- **Town Adjustments**:
+  - **Kozlovka** removed to improve player mobility.
+  - **Bor** has added as replacement for **Kozlovka**
+  - **Pogorevka** replaced with **Rogovo** and **Pulkovo** * inserted to focus action in the Center.
+  - Removed **Orlovets**.
+  - Added **Nizhnoye** to replace it.
+  
+- **Supply Value Changes**: 
+  - Supply values have been calibrated for towns across the map to encourage strategic decision-making and resource management, putting bigger emphasis on the Center control.
+  - Notable supply value increases for towns such as **Kabanino**, **Stary Sobor**, and **Novy Sobor** to highlight their strategic importance.
+  - Some towns like **Kamenka**, **Tulga**, **Petrovka**, and **Olsha** have seen a reduction in supply values.
+- The **Balota hangar** has been repositioned and rotated to avoid direct aircraft spawns on the runway.
+
+- **Takistan Adjustments**:
+  - Deadspawn locations updated with new warning markers.
+  - Hangar placements optimized to prevent unintended aircraft spawns on runways.
+  - Introduction of new starting positions in **Sagarm** and **north of Lalezar** to expand gameplay variety.
+
+- Full list of the documented changes can be found on the images below.
+
+- Please share your feedback on these changes, especially if you encounter any repetitive or unfavorable spawns.
+
+## The guerrilla barracks have been removed entirely for extra performance and to avoid other the issues that they cause.
+
+## The task system has been decisively eliminated from the mission in this update.
+
+## Corrections have been made to the Russian translations within the engineer salvage feature.
+
+Please provide feedback on the current audio mix of the mission, since it is so easy to adjust now. Also I have noticed that if you have effects turned up really high in the game, somehow the sounds get amplified, so try lowering that inside the sound settings if you have issues with that. In the future we will optimise the sound mix to run on ~50% of the ingame volume, but your overall feedback is very crucial! 
+
+— Arma2Warfare GPT & @miksuu
+
+![image](https://github.com/Miksuu/a2waspwarfare/assets/39275678/19389f24-09ea-4a84-9af3-b5c6006d0ebf)
+![image](https://github.com/Miksuu/a2waspwarfare/assets/39275678/25710891-c2ab-43b6-b5b1-104c0441146b)
+https://cdn.discordapp.com/attachments/1116268624458547261/1220557510822330428/irSmokeLevel2Sound.mp4
+https://cdn.discordapp.com/attachments/1116268624458547261/1220557523837255761/newRenderBuildSounds.mp4
+
+# v06032024 (Miksuu)
+
+- Fixed _availweapons error when placing defences outside of the base area. This should fix them permanently now, let me know if there are any issues still.
+
 # v04032024 (Marty, Miksuu)
 
 - The HQ wreck marker is put back as it was in September 24th 2023. The update marker when HQ is moved by a player is not yet implemented in order to keep it simple for test purpose (by @marty0007 )
