@@ -1,1 +1,1 @@
-https://www.youtube.com/live/Jt_TyTyPXmw?si=9ydrdL8FsXjfH3E_
+https://www.youtube.com/live/Jt_TyTyPXmw
