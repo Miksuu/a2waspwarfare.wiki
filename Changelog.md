@@ -603,7 +603,6 @@ This is something we can't utilise the new system for managing the files (since 
 - Other changes such as making machinegunner groups to only have machinegunners, sniper group has now two soldiers instead of one
 
 **-- Increased TOW damage against T-90 slightly (damage modifier up from 23 to 33)**
-Thanks for the suggestion @tr1ppl3 !
 
 **-- Replaced all instances of ``side player`` with ``side group player`` syntax, fixing a rare bug when BMP-2 would spawn on top of you and killing the player, and the script would not remove the Konkurs launcher from that HF1 BMP-2 because ``side player`` returned civilian faction when the player was dead**
 
@@ -640,7 +639,7 @@ Thanks for the suggestion @opftafel007 !
 **-- Fixed some minor misplacements of the order in the AF buy menu for vehicles such as AH6, UH1, AH64, MI8**
 > Let me know if somethings still off that I didn't notice for some reason (other than Air menu is not organised, yet!)
 
-# v12082023 (Miksuu, Jupiter, Cleinstein, DMR)
+# v12082023 (Miksuu, Cleinstein, DMR)
 
 ||@everyone :stalin_ping: ||
 Important update before we get in to the changelog:
@@ -714,7 +713,7 @@ is calculated:
 - Camos are not the most optimal for every aircraft (for example, the takistani Su-25T has desert camo on both maps)
 ~~- Now that An-2 is on AF1 on both maps, to my knowledge, OPFOR does not have any AF2 aircraft. Perhaps we'll move ambu helicopters to that level for both factions, or such.~~
 
-I'd like to thank you @tr1ppl3 for this brilliant idea and your spreadsheet to rework the whole air balance. 
+I'd like to thank you for community contributor for this brilliant idea and your spreadsheet to rework the whole air balance. 
 Many thanks for @cleinstein helping to put it together.
 And @DMR#1208 for helping me to implement all of this stuff in to the mission.
 
@@ -736,7 +735,7 @@ Thanks, and have fun on the server enjoying the largest update so far (with its 
 **-- Fixed a bug where ground vehicle AI's with IR Smoke made a warning sound when player was not inside the vehicle**
 
 @everyone 
-We've been working on a huge Air Balancing patch with @DMR#1208 @tr1ppl3 and @cleinstein. Loadout generator is pretty much done, with the correct prices on the weapons. They can be found here: https://pastebin.com/DTEperMn . What do you think? To ensure we will get everything right, I think that we'll release this patch next week and have an air event on Saturday and perhaps briefly testing @quadxd 's new Tasmania map on Sunday. Repacked @a2waspterrainsv7 modpack can be found here: https://drive.google.com/file/d/1RuJAPTLG8L-DOeeYbThVnbuNsFKfZrp3/view?usp=sharing. Keys have been added to the server now, although the server might require a restart so don't enable these mods yet, and I think during non-events you should keep them off anyways, since they are not needed.
+We've been working on a huge Air Balancing patch with @DMR#1208, a community contributor and @cleinstein. Loadout generator is pretty much done, with the correct prices on the weapons. They can be found here: https://pastebin.com/DTEperMn . What do you think? To ensure we will get everything right, I think that we'll release this patch next week and have an air event on Saturday and perhaps briefly testing @quadxd 's new Tasmania map on Sunday. Repacked @a2waspterrainsv7 modpack can be found here: https://drive.google.com/file/d/1RuJAPTLG8L-DOeeYbThVnbuNsFKfZrp3/view?usp=sharing. Keys have been added to the server now, although the server might require a restart so don't enable these mods yet, and I think during non-events you should keep them off anyways, since they are not needed.
 
 # v31072023 (Miksuu)
 
@@ -758,7 +757,6 @@ Thanks for the reminder to fix this @rainbowbier !
 Thanks for the suggestion @DMR#1208!
 
 **-- Lowered Artillery ammo upgrade cost from 2500,5250,9000 to 2500,3500,6000**
-Thanks for the suggestion @tr1ppl3 !
 
 **-- Change the color of the airlifters in AF unit buy menu to make it so that it's not unreadable when clicked**
 
@@ -894,7 +892,6 @@ Thanks @cleinstein and 0=1 for the bug report.
 Thanks for the bug report @quadxd !
 
 **-- Added two mags of 250 round to GSh-23 cannon of the MI-24P, just like in the old mission**
-Thanks for the suggestion @tr1ppl3 !
 
 **-- Replaced RPG-18 soldiers with RPG-7 soldiers in the town depots, just like in the old mission**
 Thanks for the suggestion @opftafel007 !
@@ -1060,7 +1057,6 @@ Feedback is always appreciated!
 
 **-- Modify "Changelog" message on the top right when the player joins a slot, to be more appropriate and to inform the players about the current state of the mission**
 *[Commit by @miksuu on 11/06/2023]*
-Thanks for the suggestion @tr1ppl3 !
 
 **-- Remove default service point walls when built with supply from HQ**
 *[Commit by @miksuu on 11/06/2023]*
