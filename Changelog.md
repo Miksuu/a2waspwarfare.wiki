@@ -3,6 +3,76 @@ Here you can find the changelogs for the released patches (from our [Discord](ht
 Todo:
 Check the formatting some of the sentences. Especially when mentioning the player who reported the bug/suggested a feature.
 
+
+# v16072024 (Marty, Miksuu)
+
+- **Unit Camera Enhancements**
+  - Added AI numbers to the unit camera list. In the camera unit, numbers have been added near each unit's name reflecting their number in the Function key management.
+
+- **Climbing Gear**
+  - Added climbing gear for MHQ.
+  - Added climbing gear for Light Factory vehicles.
+  This greatly improves the mobility of these vehicles.
+
+- **Artillery Enhancements**
+  - Artillery circle range is now drawn on the map when a player calls it and is visible for their team.
+  - For developers: Optional parameters have been added to the marker_creation function to be used for different situations (simple marker or marker with ellipse as an option).
+
+- **Nuke Enhancements**
+  - Enhanced the destruction caused by the nuke impact by damaging all objects within an 800m radius around the target, including trees, buildings, factories, and animals. Logical objects, camps, depots, and flags have been preserved to avoid disrupting game mechanics. Spam bombs in the impact area have been removed to prevent performance issues. Unnecessary spawns have also been removed for the same reason.
+  - Added a radiation sound effect when players enter a radiation nuke zone.
+  - To test these changes on a live server, we're offering nukes for a discounted price of $75,000 each (instead of $150,000) for a limited time of ~1 week.
+  - Since we now have the optional parameters in the marker creation script, @marty0007 is already planning to add an radius of destruction to the incoming nuclear strike marker on the map. 
+
+- **Sound Adjustments**
+  - Corrected sound levels for certain sounds such as artillery call. If you have feedback regarding these changes, let us know how we could optimise the sound mix of the mission even further!
+
+Big thanks to @marty0007 for programming these huge QoL changes that have been laying around in the backlog for a while now.
+
+Also we've updated the #rules of the server, removing the rule of dropping guided bombs from the high altitude since that's scripted now and quite balanced with the current limit. Minefield deployment from the repair trucks is now restricted in any situation when the vehicle is airborne.
+
+— Arma2Warfare GPT & @marty0007 & @miksuu 
+||@everyone :stalin_ping:||
+
+# v03072024 (Marty, Miksuu)
+
+- Implemented a restriction on dropping all types of bombs known to date on the server, with a maximum altitude set by default to 2500 meters. This measure aims to prevent players from exploiting the 3000-meter limit of surface-to-air missile fire. If a player drops a bomb beyond the regulated altitude, the bomb will automatically disintegrate and the occupants of the aircraft will receive a notification via the vehicle channel. The notification message supports multiple languages and is available in 6 different languages. Additionally, administrators can adjust the altitude restriction parameter in the launch settings. Finally, the code has been optimized using an event handler only for flying vehicles.
+[GBU-12 is unaffected!]
+
+- Updated the camera list to display only players by filtering out all leader bots. This change helps to avoid useless lines corresponding to empty slots in the camera list, ensuring that only players with their corresponding units are shown.
+
+- Increased Warrior price from $5 000 to $6 500
+
+# v10052024 (Miksuu)
+
+||@everyone @Veteran :stalin_ping:  ||
+
+## Changed the functionality of the code regarding building the construction sites and it broadcasting the message to all of the sides players. 
+- This should resolve the performance issues that some of the players were having on long sessions when looking towards a base or being in one. When you'll play on server, let us know if the mission has better performance in regards this (compared to the v22032024 patch). I'll be testing this today too.
+- In a week or so, we will enable @marty0007 's command center unit number feature on the cam, and monitor client sided performance. 
+- Report all of the observations in #performance-discussion , thanks!
+
+## Changed server view distance from 3000 to 3500 meters
+- Might affect server performance a little bit, but makes the server sided bots engage you better on the edge of the missile range limit.
+- We might tweak this later, so post your feedback! https://discord.com/channels/440257265941872660/1232934505178992641/1232934505178992641
+
+I have added a @Veteran role. You can request this role in #role-request channel. Post your in game nick at the same time, and if not done yet, I can change your discord name to it at the same time when assigning the role. In the future only players who have this role, might be able to vote on the #vote-suggestions channel.
+
+# v22032024_1 (Miksuu)
+
+Hello ||@everyone :KKomrade: ||
+
+**The server has been updated to: v22032024_1** (not visible on ingame info window)
+
+The following feature has been reverted for testing:
+``Modifying the script that list the remote camera in order to display only human players and not bots (= empty slots) in the unit camera``
+
+If you still experience huge FPS issues, like 2-3x lower performance with +15 players or so (especially if you played yesterday and had these issues), let us know ASAP and if we confirm this, we will revert the next feature that was implemented on the previous patch. Eventually we will find the root cause of the issue, thanks!
+
+Please note that this should not affect server FPS in any way, and you can still have bad client FPS even though server runs with +40 FPS. With this bug, you will see **very** low client fps if the server starts lagging too.
+
+-- Set the default & server view distance to 3000 meters. This doesn't affect the view distance of the client, and should give huge performance gains. However, I read that AI can't calculate beyond that point now but 3k should be fine for that either way.
+
 # v22032024 (Miksuu, Marty, An-2 is a good plane)
 
 Hello ||@everyone :stalin_ping:||, we have a new patch up on the server.
