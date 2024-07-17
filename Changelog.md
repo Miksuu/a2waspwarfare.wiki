@@ -22,7 +22,7 @@ Check the formatting some of the sentences. Especially when mentioning the playe
   - Enhanced the destruction caused by the nuke impact by damaging all objects within an 800m radius around the target, including trees, buildings, factories, and animals. Logical objects, camps, depots, and flags have been preserved to avoid disrupting game mechanics. Spam bombs in the impact area have been removed to prevent performance issues. Unnecessary spawns have also been removed for the same reason.
   - Added a radiation sound effect when players enter a radiation nuke zone.
   - To test these changes on a live server, we're offering nukes for a discounted price of $75,000 each (instead of $150,000) for a limited time of ~1 week.
-  - Since we now have the optional parameters in the marker creation script, @marty0007 is already planning to add an radius of destruction to the incoming nuclear strike marker on the map. 
+  - Since we now have the optional parameters in the marker creation script, @marty0007 is already planning to add a radius of destruction to the incoming nuclear strike marker on the map. 
 
 - **Sound Adjustments**
   - Corrected sound levels for certain sounds such as artillery call. If you have feedback regarding these changes, let us know how we could optimise the sound mix of the mission even further!
