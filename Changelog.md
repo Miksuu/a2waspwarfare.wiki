@@ -3,6 +3,54 @@ Here you can find the changelogs for the released patches (from our [Discord](ht
 Todo:
 Check the formatting some of the sentences. Especially when mentioning the player who reported the bug/suggested a feature.
 
+# v31072024 (Marty, Miksuu)
+||@everyone :stalin_ping:||
+
+- New feature to tune view distance automatically based on a set target FPS that is configurable with hotkeys has been added!
+
+## Use Action 18: Turn the feature on/off
+
+This will adjust your view distance to keep your FPS within +/- 2 of the set target FPS.
+Right now the target FPS is being saved to your profile, but you need to turn on the feature every time you join the game. We might change this later.
+
+### While turned on
+Use Action 19 = Decrease target FPS
+Use Action 20 = Increase target FPS
+
+With parameters of:
+Target FPS decrease/increase per press: 1 (you can hold the key down)
+FPS range: 5
+Default target FPS: 60 (when you change it, it will be saved to your profile namespace!)
+Min target FPS: 30
+Max target FPS: 240
+(As of mission version v31072024)
+
+### While turned off
+Use Action 19 = Decrease view distance
+Use Action 20 = Increase view distance
+(like before, and acording to #use-action-shortcuts )
+
+The parameters of the features can be adjusted easily. 
+Regarding the FPS range setting of the automatic view distance optimizer, be sure to leave feedback regarding how it works on your PC so we can change it or implement feature to adjust it in game.
+
+Thanks a lot to @marty0007 for programming this feature. Additionally, I contributed to it by making the feature more configurable for the user.
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! ATTENTION !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+:trophy:  We are finishing our plans to host 2-3 tournaments with a shared price pool of **~1800$**. Be sure to be tuned to our Discord channels for more information in the coming days!
+
+# v23072024 (Marty, Miksuu)
+
+- **FAB-250 and MK-82 Bombs:**
+  - FAB-250 and MK-82 bombs will now be destroyed if a player locks a target and the distance to the target is above 2000m. Players will receive a hint message notification.
+
+- **Defences Distance:**
+  - Increased the defences distance from 300m to 350m. This adjustment should resolve any remaining but rare issues of defences not manning properly.
+
+- **AFK Timer Adjustment:**
+  - Lowered the AFK timer from 15 to 10 minutes. Future offenders who frequently trigger the AFK timer may receive a short ban. Please remember that bypassing the script is not allowed. Join only when you have the time to commit to playing. Thank you.
+
+- **Server Logging Disabled:**
+  - Disabled logging on the server to improve performance. We have not been able to catch the bug related to ghost base areas and haven't received any reports about it for months. It may have been resolved with recent performance enhancements on the new server.
 
 # v16072024 (Marty, Miksuu)
 
