@@ -37,7 +37,7 @@ Regarding the FPS range setting of the automatic view distance optimizer, be sur
 Thanks a lot to @marty0007 for programming this feature. Additionally, I contributed to it by making the feature more configurable for the user.
 
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! ATTENTION !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-:trophy:  We are finishing our plans to host 2-3 tournaments with a shared price pool of **~1800$**. Be sure to be tuned to our Discord channels for more information in the coming days!
+:trophy:  We are currently finishing our plans to host 2-3 tournaments with a shared price pool of **~1800$**. Be sure to be tuned to our Discord channels for more information in the coming days!
 
 # v23072024 (Marty, Miksuu)
 
