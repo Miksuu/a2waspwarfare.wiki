@@ -7,6 +7,7 @@ Check the formatting some of the sentences. Especially when mentioning the playe
 ||@everyone :stalin_ping:||
 
 - New feature to tune view distance automatically based on a set target FPS that is configurable with hotkeys has been added!
+- You need to set the following hotkeys to make the feature work (from the Custom controls menu):
 
 ## Use Action 18: Turn the feature on/off
 
