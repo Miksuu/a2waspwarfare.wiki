@@ -29,7 +29,7 @@ Max target FPS: 240
 ### While turned off
 Use Action 19 = Decrease view distance
 Use Action 20 = Increase view distance
-(like before, and acording to #use-action-shortcuts )
+(like before, and according to #use-action-shortcuts )
 
 The parameters of the features can be adjusted easily. 
 Regarding the FPS range setting of the automatic view distance optimizer, be sure to leave feedback regarding how it works on your PC so we can change it or implement feature to adjust it in game.
